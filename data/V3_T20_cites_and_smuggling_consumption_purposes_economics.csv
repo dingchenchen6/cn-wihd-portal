@@ -1,0 +1,12 @@
+﻿"use_cat","n_records_44yr","share_pct","wild_share_pct","seized_records","yr_mean_2010_2016","yr_mean_2017_2019","yr_mean_2020_2024","pct_chg_2024_vs_1016","dataset","n_records","n_valued","total_val_rmb_m","total_val_usd_m","median_val_rmb","median_prison_mo","median_fine_rmb","med_fine_to_val_pct","med_sanction_to_val_pct"
+"Fashion_Leather_Fur",24154,46.7,60.1,559,1254,1030.3,808.6,-35.5,"CITES_44yr_1981_2024",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Live_Pet_or_Breeding",12049,23.3,25.2,156,410.9,548.7,148.6,-63.8,"CITES_44yr_1981_2024",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Ornament_Ivory_Trophy",5466,10.6,40.3,244,252.9,188,114.8,-54.6,"CITES_44yr_1981_2024",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Scientific_or_Other",3967,7.7,27.4,198,204.3,164.7,141.4,-30.8,"CITES_44yr_1981_2024",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Food_Meat_or_Bodies",3083,6,32.9,99,91,128.3,283,211,"CITES_44yr_1981_2024",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Traditional_Medicine",3031,5.9,31,1345,93.3,70.3,47.8,-48.8,"CITES_44yr_1981_2024",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Ornament_Ivory_Luxury_Smuggling",NA,NA,NA,NA,NA,NA,NA,NA,"CrossBorder_Smuggling_927",508,316,1972.05,297.65,190002,36,50000,16.67,83.3
+"Traditional_Medicine_Smuggling",NA,NA,NA,NA,NA,NA,NA,NA,"CrossBorder_Smuggling_927",131,103,420.31,61.08,248320,36,30000,19.68,83.5
+"Food_Culinary_Smuggling",NA,NA,NA,NA,NA,NA,NA,NA,"CrossBorder_Smuggling_927",80,51,90.59,13.25,100896,36,45000,70.5,224.6
+"Live_Pet_Smuggling",NA,NA,NA,NA,NA,NA,NA,NA,"CrossBorder_Smuggling_927",132,49,69.9,10.24,75000,60,30000,25,266.7
+"Other_or_Mixed_Smuggling",NA,NA,NA,NA,NA,NA,NA,NA,"CrossBorder_Smuggling_927",76,45,43.83,6.45,92700,32.5,30000,31.19,106.3

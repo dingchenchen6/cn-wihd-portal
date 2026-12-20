@@ -1,0 +1,16 @@
+﻿"response","predictor","std_beta","se","p_value","response_r2","path_label","boot_ci_low","boot_ci_high","global_fisher_c","global_df","global_p"
+"z_baidu_dem","z_gdp",0.489,0.169,0.0072,0.262,"GDP -> Baidu_Demand",0.124,0.91,11.61,10,0.312
+"z_baidu_dem","z_forest",0.336,0.169,0.0564,0.262,"Forest -> Baidu_Demand",0.046,0.651,11.61,10,0.312
+"z_amap_o2o","z_gdp",-0.029,0.162,0.8564,0.384,"GDP -> Amap_O2O_POI",-0.343,0.345,11.61,10,0.312
+"z_amap_o2o","z_baidu_dem",0.631,0.162,5e-4,0.384,"Baidu_Demand -> Amap_O2O",0.2,1.067,11.61,10,0.312
+"z_smuggling","z_baidu_dem",0.522,0.198,0.0137,0.424,"Baidu_Demand -> Smuggling",0.118,0.95,11.61,10,0.312
+"z_smuggling","z_amap_o2o",0.031,0.186,0.8699,0.424,"Amap_O2O -> Smuggling",-0.405,0.41,11.61,10,0.312
+"z_smuggling","z_gdp",0.206,0.159,0.2057,0.424,"GDP -> Smuggling",-0.184,0.555,11.61,10,0.312
+"z_online","z_baidu_dem",0.284,0.22,0.2083,0.434,"Baidu_Demand -> Online",-0.178,0.722,11.61,10,0.312
+"z_online","z_amap_o2o",-0.171,0.189,0.3725,0.434,"Amap_O2O -> Online",-0.56,0.268,11.61,10,0.312
+"z_online","z_smuggling",0.31,0.194,0.1218,0.434,"Smuggling -> Online",-0.101,0.682,11.61,10,0.312
+"z_online","z_forest",0.366,0.156,0.0266,0.434,"Forest -> Online_Supply",0.073,0.742,11.61,10,0.312
+"z_hunting","z_forest",0.139,0.157,0.3855,0.461,"Forest -> Rural_Hunting",-0.157,0.424,11.61,10,0.312
+"z_hunting","z_baidu_dem",0.465,0.164,0.0088,0.461,"Baidu_Demand -> Hunting",0.041,0.848,11.61,10,0.312
+"z_hunting","z_gdp",0.323,0.168,0.0645,0.461,"GDP -> Rural_Hunting",-0.023,0.647,11.61,10,0.312
+"z_hunting","z_smuggling",-0.385,NA,0.0179,NA,"Residual_Cov: Hunting ~~ Smuggling",NA,NA,11.61,10,0.312
