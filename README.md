@@ -1,52 +1,27 @@
-# CN-WIHD v3.5: China Wildlife Illegal Hunting, Trade and Governance Research Portal
+# CN-WIHD v4.0: Audited Data and Portal for China's Wildlife Hunting and Trade Governance
 
-Interactive web portal, aggregated statistical tables, and verification scripts for the China Wildlife Illegal Hunting and Trade Database (CN-WIHD v3.5; 1981-2026).
-
-**Interactive Web Portal (GitHub Pages):** https://dingchenchen6.github.io/cn-wihd-portal/
+Interactive research portal: https://dingchenchen6.github.io/cn-wihd-portal/
 
 ## Overview
 
-CN-WIHD v3.5 integrates 28 empirical streams spanning 46 years (1981-2026) across 3,071 native Chinese terrestrial vertebrates (Mammalia, Aves, Reptilia, and Amphibia), including CITES trade records (1981-2024), domestic hunting prosecutions (336 prefectures, 9,126 verdicts, 3.15 million individuals), cross-border smuggling cases (927 records, 538 cases), nationwide camera-trap surveys (349 deployments, 154 reserve disturbance records), bilingual Wikipedia pageview panels (137 months, 315,324 species-months), six Chinese digital platforms (16-year Baidu Search Index across 60 keywords, 100 paired overt-versus-coded compliance audits, 952 item-level Taobao shipping records, and 553 dated Douyin clips), 691 geocoded physical retail storefronts across all 31 provincial capitals, 5.55 million 19-year GBIF China citizen-science observations, NGO patrol and litigation archives (2008-2026), Wayback policy captures, 59 OpenAlex bibliographic records, and 973 monthly Wikimedia platform exposure baselines.
+This repository archives the audited aggregated tables, publication figures, and interactive web portal for version 4.0 of the China Wildlife Illegal Hunting and Trade Database (CN-WIHD v4.0). The synthesis integrates four reconciled data pillars:
+
+1. **Species protection and digital visibility**: Four-class reconciliation of China's official 2021 List of State Key Protected Wild Animals against the GBIF Taxonomy Backbone (620 verified protected species across 3,012 strictly terrestrial native vertebrates after excluding 59 marine taxa) paired with a uniform 3,071-species Wikidata and Wikipedia census (625,289 monthly pageview rows across 2015-07 to 2025-12).
+2. **Spatial calibration and camera-trap cross-validation**: 31-fold leave-one-province-out spatial validation across 336 prefectures (9,126 verdicts) and standardized camera-trap abundance models across 158 surveys (2,105 large-mammal rows, >=5 kg) with prefecture boundary-distance sensitivity and reserve disturbance records.
+3. **Market restructuring and platform moderation**: 16-year authorized Baidu search seasonality (Holm-corrected across 25 keywords), 31-province partial correlations controlling for GBIF records and per-capita GDP, CLIA fur harvest statistics (2018-2023), filtered Dianping (12 cities) and geocoded AMap (31 provincial capitals, 691 venues) retail ledgers, unit-separated CITES and US LEMIS records, and a 24-parent equal-weighted overt-versus-coded moderation audit across four domestic platforms.
+4. **Case-level cross-border sentencing**: Deduplicated ln-ln quantile regressions across 510 unique cross-border smuggling cases (single-row fine n = 264, imprisonment n = 285) with 2,000 province-cluster bootstrap resamples and dual-solver verification (`br` vs `fnb`).
 
 ## Repository Structure
 
-```text
-.
-├── docs/                                # Static GitHub Pages interactive research portal
-│   ├── index.html                       # Self-contained portal with inline GS(2024)0650 GeoJSON
-│   ├── .nojekyll
-│   └── assets/
-│       ├── cn_prov_gs2024.geojson       # Simplified China provincial boundaries (GS(2024)0650)
-│       ├── cn_lines_gs2024.geojson      # Standard national boundary and ten-dash line
-│       └── figures/                     # Web-optimized PNGs of Main Figs. 1-4 and ED Figs. 1-8
-├── data/                                # Aggregated summary tables (V3_T01 to V3_T36)
-│   ├── V3_T01_*.csv ... V3_T36_*.csv    # Model outputs, valuation bounds, and bias diagnostics
-│   └── database_inventory.csv           # Row-count inventory of 53 SQLite tables and 9 views
-├── code/
-│   └── reproduce_key_metrics.R          # Base R verification script for headline summary metrics
-├── LICENSE
-└── README.md
-```
+- `docs/`: Static interactive portal (`index.html`) and 450 dpi PNG figures (`assets/Fig1..4.png`, `assets/ED_Fig1..4.png`).
+- `data/`: Audited aggregated CSV tables (`V4_T01b` to `V4_T07c`) and summary metadata (`V4_SUMMARY_KEY_METRICS.json`).
+- `code/`: Summary verification script (`reproduce_key_metrics.R`).
+- `LICENSE`: MIT license for portal code and aggregated summary tables.
 
-## Reproducing Summary Checks
+## Primary Data Provenance
 
-Requires R (>= 4.2; base R only for `code/reproduce_key_metrics.R`). Run from the repository root:
-
-```bash
-Rscript code/reproduce_key_metrics.R
-```
-
-## Notes on Evidence Tiers and Data Availability
-
-- Official statistical audits, directly observed enforcement or survey floors, and detection-adjusted scenario estimates ($p_d \in \{20\%, 10\%, 5\%\}$) are separated throughout the portal and summary tables.
-- Full manuscript drafts and raw third-party archives are kept outside this public portal repository during peer review; complete replication code and underlying database build pipelines will be archived upon publication.
+Primary published datasets originate from Liang et al. (2023, *Nature*, Figshare `10.6084/m9.figshare.22114913.v1`), Song et al. (2023, *Ecology*, `10.1002/ecy.4046`), the official 2021 NFGA/MARA List of State Key Protected Wild Animals, the CITES Trade Database, US FWS LEMIS, GBIF, IUCN Red List, CLIA, and the Wikimedia Pageviews API. Domestic platform outputs are released strictly as anonymized aggregated metrics.
 
 ## Contact
 
-Chenchen Ding, Ph.D.  
-Institute of Ecology, Peking University & International Institute for Applied Systems Analysis (IIASA)  
-ORCID: https://orcid.org/0000-0001-6706-7996 | Email: chenchen.ding@pku.edu.cn
-
-## License
-
-Code in `code/` and portal assets in `docs/` are released under the MIT License (see `LICENSE`). Aggregated statistical tables in `data/` are provided under CC BY 4.0.
+Chenchen Ding (ORCID: 0000-0001-6706-7996)

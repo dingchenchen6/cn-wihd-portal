@@ -1,0 +1,18 @@
+{
+  "version": "CN-WIHD v4.0 (Zero-Defect Audited Refinement)",
+  "terrestrial_species_total": 3012,
+  "marine_species_excluded": 59,
+  "verified_law21_terrestrial": 620,
+  "legacy_law21_terrestrial": 351,
+  "obs_hunted_terrestrial": 610,
+  "obs_hunted_unprotected": 403,
+  "obs_hunted_triple_blind": 95,
+  "pred_only_triple_blind": 290,
+  "unbiased_wiki_zh_terrestrial": 2659,
+  "unbiased_bilingual_126_panel_species": 1561,
+  "camera_trap_clean_rows": 2105,
+  "camera_trap_clean_surveys": 158,
+  "camera_trap_clean_species": 55,
+  "crossborder_independent_cases": 510,
+  "dual_solver_max_diff": 1.376e-08
+}

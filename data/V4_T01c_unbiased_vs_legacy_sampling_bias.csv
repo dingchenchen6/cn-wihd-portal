@@ -1,0 +1,4 @@
+"fig_hunting_group","n_species","legacy_zh_cov_pct","unbiased_zh_cov_pct","unbiased_zh_complete126_pct","unbiased_bilingual126_pct","unbiased_median_views_all","unbiased_median_views_with_page"
+"observed_hunted",610,91.3,98.4,89.5,85.7,88.9,90.7
+"predicted_only",750,45.5,95.6,80.7,70.1,20.8,22.2
+"unhunted",959,40.4,94.5,64.7,53.4,8.4,8.9

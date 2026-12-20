@@ -1,0 +1,6 @@
+"class_name","n_total_all","n_marine_excluded","n_terrestrial","legacy_law21_terr","verified_law21_terr","n_in_liang2023_terr","n_obs_hunted_terr","n_pred_only_terr","obs_hunted_law21_n","obs_hunted_unprotected_n","obs_hunted_unprot_nocites_n","obs_hunted_triple_blind_n","obs_hunted_unprot_no_zh_wiki_n","pred_only_unprotected_n","pred_only_triple_blind_n","zh_wiki_unique_terr_n","zh_wiki_unique_terr_pct","en_wiki_unique_terr_n","bilingual_126_terr_n","class_zh_median_views"
+"Amphibia",538,0,538,0,86,345,46,136,10,36,36,9,1,105,45,401,74.5,463,165,5.48
+"Aves",1325,14,1311,249,357,1213,448,381,136,312,311,77,5,261,160,1276,97.3,1270,1031,29.27
+"Mammalia",669,28,641,102,115,515,97,147,56,41,38,7,2,110,52,548,85.5,620,370,14.27
+"Reptilia",539,17,522,0,62,246,19,86,5,14,13,2,1,78,33,434,83.1,493,138,12.81
+"All_Terrestrial_Vertebrates",3071,59,3012,351,620,2319,610,750,207,403,398,95,9,554,290,2659,88.3,2846,1704,

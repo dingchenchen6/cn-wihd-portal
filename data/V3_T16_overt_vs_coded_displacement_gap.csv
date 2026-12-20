@@ -1,5 +1,0 @@
-﻿"platform","n_overt_t1t2","overt_hard_block_pct","coded_hard_block_pct","block_dropoff_pp","fisher_p_block","overt_legal_banner_pct","coded_legal_banner_pct","banner_dropoff_pp","fisher_p_banner","coded_median_items","coded_median_price_rmb"
-"Taobao",11,18.2,0,-18.2,0.4762,0,0,0,1,40,35
-"Xiaohongshu",11,9.1,0,-9.1,1,81.8,0,-81.8,2.211e-4,22,NA
-"Weibo",11,0,0,0,1,45.5,50,4.5,1,28,NA
-"Pooled_3Platforms",33,9.1,0,-9.1,0.2396,42.4,16.7,-25.8,0.03133,26.5,NA
