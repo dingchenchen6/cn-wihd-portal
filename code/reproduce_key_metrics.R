@@ -1,4 +1,4 @@
-# Reproduce headline summary metrics from CN-WIHD v3.4 aggregated result tables
+# Reproduce headline summary metrics from CN-WIHD v3.5 aggregated result tables
 # Run from repository root: Rscript code/reproduce_key_metrics.R
 
 data_dir <- "data"
@@ -17,7 +17,7 @@ t29 <- read.csv(file.path(data_dir, "V3_T29_becker_quantile_regression_bootstrap
                 stringsAsFactors = FALSE)
 inv <- read.csv(file.path(data_dir, "database_inventory.csv"), stringsAsFactors = FALSE)
 
-cat("CN-WIHD v3.4 public archive verification\n")
+cat("CN-WIHD v3.5 public archive verification\n")
 cat(sprintf("Database objects: %d tables, %d views\n",
             sum(inv$object_type == "table"), sum(inv$object_type == "view")))
 cat(sprintf("Valuation pathways tabulated: %d\n", nrow(t30)))
@@ -56,3 +56,16 @@ print(qr90, row.names = FALSE)
 dy <- t32[t32$module == "Douyin_Default_PubYear_Decay", ]
 share_2426 <- sum(dy$primary_metric[as.integer(dy$group_or_year) >= 2024])
 cat(sprintf("Douyin default-ranked share in 2024-2026: %.1f%%\n", share_2426))
+
+# Verify CN-WIHD v3.5 19-year six-platform longitudinal panel & enforcement scissors
+t33 <- read.csv(file.path(data_dir, "V3_T33_six_platforms_annual_panel_2008_2026.csv"), stringsAsFactors = FALSE)
+t34 <- read.csv(file.path(data_dir, "V3_T34_six_platforms_its_policy_and_exposure_models.csv"), stringsAsFactors = FALSE)
+emg_pre  <- sum(t33$total_events[t33$policy_era == "1_Open_Pre2017" & t33$platform_group %in% c("Douyin_Kuaishou", "Xiaohongshu")])
+tot_pre  <- sum(t33$total_events[t33$policy_era == "1_Open_Pre2017"])
+emg_2326 <- sum(t33$total_events[t33$policy_era == "4_Qingfeng_Wangdun" & t33$platform_group %in% c("Douyin_Kuaishou", "Xiaohongshu")])
+tot_2326 <- sum(t33$total_events[t33$policy_era == "4_Qingfeng_Wangdun"])
+cat(sprintf("Emerging Douyin/Kuaishou + Xiaohongshu share: %.1f%% (2008-16) -> %.1f%% (2023-26)\n",
+            100 * emg_pre / tot_pre, 100 * emg_2326 / tot_2326))
+or20 <- t34[t34$model_name == "Logit_EmergingShare_AllVerified" & t34$term == "post_2020", ]
+cat(sprintf("Post-2020 emerging channel displacement OR = %.3f (95%% CI %.3f-%.3f, P = %.3e)\n",
+            or20$irr_or, or20$ci_low, or20$ci_high, or20$p_value))

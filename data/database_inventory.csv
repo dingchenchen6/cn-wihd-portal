@@ -2,7 +2,7 @@ object_name,object_type,verified_row_count
 dim_external_databases,table,56
 dim_platform_access_audit,table,9
 dim_policy_enforcement_timeline,table,19
-dim_source_registry,table,37
+dim_source_registry,table,43
 dim_species_master,table,3235
 dim_taxonomy_crosswalk,table,5247
 fact_amap_31provinces_5cat_summary,table,155
@@ -24,6 +24,7 @@ fact_crossborder_trade_records,table,927
 fact_dianping_physical_poi_12cities,table,72
 fact_douyin_temporal_and_farming,table,179
 fact_douyin_video_engagement,table,374
+fact_gbif_cnnic_annual_baselines_2008_2026,table,19
 fact_iecology_inat_china,table,2234
 fact_iecology_policy_topics_bilingual,table,2850
 fact_iecology_wiki_bilingual_monthly,table,315324
@@ -40,9 +41,14 @@ fact_news_gdelt_daily,table,1049
 fact_news_incidents,table,563
 fact_ngo_and_industry_valuation_v34,table,18
 fact_ngo_historical_online_baselines,table,15
+fact_openalex_online_iwt_literature,table,59
 fact_prefecture_hunting_panel,table,336
+fact_six_platforms_longitudinal_events,table,560
+fact_six_platforms_ngo_gov_lit_milestones,table,44
 fact_taobao_items_origin_sales,table,952
+fact_wayback_platform_policy_archive,table,171
 fact_wiki_censorship_invariant_topics,table,3055
+fact_wiki_six_platforms_exposure_monthly,table,973
 fact_wildlife_economics_policy_benchmarks,table,19
 qa_audit_log,table,42
 staging_authorized_cn_platform_indices,table,6876
@@ -51,6 +57,7 @@ vw_cites_china_44yr_annual,view,1112
 vw_cn_4platforms_100page_paired,view,100
 vw_cn_platforms_by_era,view,18
 vw_news_gears_channels_by_year,view,39
+vw_six_platforms_annual_panel_2008_2026,view,72
 vw_species_multisource_matrix,view,3071
 vw_wiki_bilingual_ddd_panel,view,315324
 vw_wiki_policy_did_panel,view,175799

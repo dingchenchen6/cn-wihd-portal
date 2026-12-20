@@ -1,12 +1,12 @@
-# CN-WIHD v3.4: China Wildlife Illegal Hunting, Trade and Governance Research Portal
+# CN-WIHD v3.5: China Wildlife Illegal Hunting, Trade and Governance Research Portal
 
-Interactive web portal, aggregated statistical tables, and verification scripts for the China Wildlife Illegal Hunting and Trade Database (CN-WIHD v3.4; 1981-2026).
+Interactive web portal, aggregated statistical tables, and verification scripts for the China Wildlife Illegal Hunting and Trade Database (CN-WIHD v3.5; 1981-2026).
 
 **Interactive Web Portal (GitHub Pages):** https://dingchenchen6.github.io/cn-wihd-portal/
 
 ## Overview
 
-CN-WIHD v3.4 integrates 24 empirical streams spanning 46 years (1981-2026) across 3,071 native Chinese terrestrial vertebrates (Mammalia, Aves, Reptilia, and Amphibia), including CITES trade records (1981-2024), domestic hunting prosecutions (336 prefectures, 9,126 verdicts, 3.15 million individuals), cross-border smuggling cases (927 records, 538 cases), nationwide camera-trap surveys (349 deployments, 154 reserve disturbance records), bilingual Wikipedia pageview panels (137 months, 315,324 species-months), six Chinese digital platforms (16-year Baidu Search Index across 60 keywords, 100 paired overt-versus-coded compliance audits, 952 item-level Taobao shipping records, and 553 dated Douyin clips), 691 geocoded physical retail storefronts across all 31 provincial capitals, 5.26 million GBIF China citizen-science observations, and NGO patrol benchmarks.
+CN-WIHD v3.5 integrates 28 empirical streams spanning 46 years (1981-2026) across 3,071 native Chinese terrestrial vertebrates (Mammalia, Aves, Reptilia, and Amphibia), including CITES trade records (1981-2024), domestic hunting prosecutions (336 prefectures, 9,126 verdicts, 3.15 million individuals), cross-border smuggling cases (927 records, 538 cases), nationwide camera-trap surveys (349 deployments, 154 reserve disturbance records), bilingual Wikipedia pageview panels (137 months, 315,324 species-months), six Chinese digital platforms (16-year Baidu Search Index across 60 keywords, 100 paired overt-versus-coded compliance audits, 952 item-level Taobao shipping records, and 553 dated Douyin clips), 691 geocoded physical retail storefronts across all 31 provincial capitals, 5.55 million 19-year GBIF China citizen-science observations, NGO patrol and litigation archives (2008-2026), Wayback policy captures, 59 OpenAlex bibliographic records, and 973 monthly Wikimedia platform exposure baselines.
 
 ## Repository Structure
 
@@ -18,10 +18,10 @@ CN-WIHD v3.4 integrates 24 empirical streams spanning 46 years (1981-2026) acros
 │   └── assets/
 │       ├── cn_prov_gs2024.geojson       # Simplified China provincial boundaries (GS(2024)0650)
 │       ├── cn_lines_gs2024.geojson      # Standard national boundary and ten-dash line
-│       └── figures/                     # Web-optimized PNGs of Main Figs. 1-4 and ED Figs. 1-7
-├── data/                                # Aggregated summary tables (V3_T01 to V3_T32)
-│   ├── V3_T01_*.csv ... V3_T32_*.csv    # Model outputs, valuation bounds, and bias diagnostics
-│   └── database_inventory.csv           # Row-count inventory of 47 SQLite tables and 8 views
+│       └── figures/                     # Web-optimized PNGs of Main Figs. 1-4 and ED Figs. 1-8
+├── data/                                # Aggregated summary tables (V3_T01 to V3_T36)
+│   ├── V3_T01_*.csv ... V3_T36_*.csv    # Model outputs, valuation bounds, and bias diagnostics
+│   └── database_inventory.csv           # Row-count inventory of 53 SQLite tables and 9 views
 ├── code/
 │   └── reproduce_key_metrics.R          # Base R verification script for headline summary metrics
 ├── LICENSE
