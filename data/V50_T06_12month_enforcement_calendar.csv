@@ -1,0 +1,61 @@
+pheno_guild,obs_month,n_sig_keywords,mean_seasonal_idx,max_seasonal_idx,qingfeng_covered,surge_flag,priority_tier
+Luxury ornament & night optics,1,2,104.595,104.595,FALSE,FALSE,Baseline
+Luxury ornament & night optics,2,2,102.595,102.595,TRUE,FALSE,Baseline
+Luxury ornament & night optics,3,2,107.22999999999999,107.22999999999999,TRUE,FALSE,Elevated_Watch
+Luxury ornament & night optics,4,2,107.61500000000001,107.61500000000001,TRUE,FALSE,Elevated_Watch
+Luxury ornament & night optics,5,2,105.095,105.095,TRUE,FALSE,Elevated_Watch
+Luxury ornament & night optics,6,2,101.22999999999999,101.22999999999999,TRUE,FALSE,Baseline
+Luxury ornament & night optics,7,2,93.195,93.195,FALSE,FALSE,Baseline
+Luxury ornament & night optics,8,2,93.41499999999999,93.41499999999999,FALSE,FALSE,Baseline
+Luxury ornament & night optics,9,2,88.83,88.83,FALSE,FALSE,Baseline
+Luxury ornament & night optics,10,2,100.6,100.6,FALSE,FALSE,Baseline
+Luxury ornament & night optics,11,2,98.185,98.185,FALSE,FALSE,Baseline
+Luxury ornament & night optics,12,2,97.245,97.245,FALSE,FALSE,Baseline
+Migration bird-netting & songbirds,1,4,96.1575,96.1575,FALSE,FALSE,Baseline
+Migration bird-netting & songbirds,2,4,101.2775,101.2775,TRUE,FALSE,Baseline
+Migration bird-netting & songbirds,3,4,106.43,106.43,TRUE,FALSE,Elevated_Watch
+Migration bird-netting & songbirds,4,4,110.295,110.295,TRUE,TRUE,Elevated_Watch
+Migration bird-netting & songbirds,5,4,107.8675,107.8675,TRUE,FALSE,Elevated_Watch
+Migration bird-netting & songbirds,6,4,98.7425,98.7425,TRUE,FALSE,Baseline
+Migration bird-netting & songbirds,7,4,92.5075,92.5075,FALSE,FALSE,Baseline
+Migration bird-netting & songbirds,8,4,90.97749999999999,90.97749999999999,FALSE,FALSE,Baseline
+Migration bird-netting & songbirds,9,4,90.53,90.53,FALSE,FALSE,Baseline
+Migration bird-netting & songbirds,10,4,99.05,99.05,FALSE,FALSE,Baseline
+Migration bird-netting & songbirds,11,4,106.28,106.28,FALSE,FALSE,Elevated_Watch
+Migration bird-netting & songbirds,12,4,99.8725,99.8725,FALSE,FALSE,Baseline
+Summer youth exotic-pet surge,1,5,82.65,82.65,FALSE,FALSE,Baseline
+Summer youth exotic-pet surge,2,5,87.576,87.576,TRUE,FALSE,Baseline
+Summer youth exotic-pet surge,3,5,93.928,93.928,TRUE,FALSE,Baseline
+Summer youth exotic-pet surge,4,5,105.53,105.53,TRUE,FALSE,Elevated_Watch
+Summer youth exotic-pet surge,5,5,110.31,110.31,TRUE,TRUE,Elevated_Watch
+Summer youth exotic-pet surge,6,5,109.27199999999999,109.27199999999999,TRUE,TRUE,Elevated_Watch
+Summer youth exotic-pet surge,7,5,113.49,113.49,FALSE,TRUE,Elevated_Watch
+Summer youth exotic-pet surge,8,5,115.06400000000001,115.06400000000001,FALSE,TRUE,Peak_Action
+Summer youth exotic-pet surge,9,5,104.896,104.896,FALSE,FALSE,Baseline
+Summer youth exotic-pet surge,10,5,100.936,100.936,FALSE,FALSE,Baseline
+Summer youth exotic-pet surge,11,5,91.402,91.402,FALSE,FALSE,Baseline
+Summer youth exotic-pet surge,12,5,83.948,83.948,FALSE,FALSE,Baseline
+Warm-season amphibians & fungi,1,5,88.52,88.52,FALSE,FALSE,Baseline
+Warm-season amphibians & fungi,2,5,89.24,89.24,TRUE,FALSE,Baseline
+Warm-season amphibians & fungi,3,5,92.624,92.624,TRUE,FALSE,Baseline
+Warm-season amphibians & fungi,4,5,102.604,102.604,TRUE,FALSE,Baseline
+Warm-season amphibians & fungi,5,5,108.406,108.406,TRUE,TRUE,Elevated_Watch
+Warm-season amphibians & fungi,6,5,113.368,113.368,TRUE,TRUE,Elevated_Watch
+Warm-season amphibians & fungi,7,5,124.264,124.264,FALSE,TRUE,Peak_Action
+Warm-season amphibians & fungi,8,5,113.82000000000001,113.82000000000001,FALSE,TRUE,Elevated_Watch
+Warm-season amphibians & fungi,9,5,97.498,97.498,FALSE,FALSE,Baseline
+Warm-season amphibians & fungi,10,5,96.072,96.072,FALSE,FALSE,Baseline
+Warm-season amphibians & fungi,11,5,88.8,88.8,FALSE,FALSE,Baseline
+Warm-season amphibians & fungi,12,5,83.766,83.766,FALSE,FALSE,Baseline
+Winter tonic & wild meat (Nov-Jan),1,3,109.47333333333333,109.47333333333333,FALSE,TRUE,Elevated_Watch
+Winter tonic & wild meat (Nov-Jan),2,3,108.43333333333334,108.43333333333334,TRUE,TRUE,Elevated_Watch
+Winter tonic & wild meat (Nov-Jan),3,3,97.41333333333333,97.41333333333333,TRUE,FALSE,Baseline
+Winter tonic & wild meat (Nov-Jan),4,3,92.93666666666667,92.93666666666667,TRUE,FALSE,Baseline
+Winter tonic & wild meat (Nov-Jan),5,3,113.92999999999999,113.92999999999999,TRUE,TRUE,Elevated_Watch
+Winter tonic & wild meat (Nov-Jan),6,3,106.54,106.54,TRUE,FALSE,Elevated_Watch
+Winter tonic & wild meat (Nov-Jan),7,3,94.55333333333333,94.55333333333333,FALSE,FALSE,Baseline
+Winter tonic & wild meat (Nov-Jan),8,3,95.08,95.08,FALSE,FALSE,Baseline
+Winter tonic & wild meat (Nov-Jan),9,3,96.18666666666667,96.18666666666667,FALSE,FALSE,Baseline
+Winter tonic & wild meat (Nov-Jan),10,3,94.63666666666667,94.63666666666667,FALSE,FALSE,Baseline
+Winter tonic & wild meat (Nov-Jan),11,3,95.85,95.85,FALSE,FALSE,Baseline
+Winter tonic & wild meat (Nov-Jan),12,3,94.62333333333333,94.62333333333333,FALSE,FALSE,Baseline

@@ -1,0 +1,6 @@
+tier_code,tier_name,target_species_n,statutory_gap_note,primary_evidence,management_instrument
+Tier_1A,Observed triple blind-spot hunted species,95,"0% in 2021 key list, 0% in CITES, below-median Zh Wiki","Verdict-hunted (77 birds, 9 amph, 7 mamm, 2 rept)",Immediate utilization-triggered watchlist & rapid population baseline
+Tier_1B,Other unprotected observed hunted species,308,403/610 (66.1%) observed hunted lack 2021 key status,Dominates 79.1% Type 1 verdicts & 3.15M individuals,Upgrade 'Three-Have' enforcement & seasonal flyway/farmland protection
+Tier_2,Footprint-sensitive threatened large mammals,38,"Decline -67% across 5-km footprint (beta=-0.715, P=0.004)",151 camera surveys; decoupled from court verdicts (P=0.93),5-km reserve buffer footprint control; livestock & dog removal
+Tier_3,Cross-border smuggled native vertebrates,46,"Large (med 20 kg), 67.6% China Red List, 88.2% key-protected",510 cases (RMB 2.678B); rarity hides from local courts,Value-proportional fines (elasticity -> 1.0) & border/airport interdiction
+Tier_4,Active non-native exotic trade species (GBIF),25,100% missing GBIF origin metadata; 76% (19/25) in China CITES,"1,186 China sightings (47.4% of freshwater turtles)","Reptile-cafe traceability, exotic whitelist & mandatory GBIF pathway flags"
