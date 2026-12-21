@@ -1,21 +1,36 @@
 #!/usr/bin/env Rscript
-# Verify core CN-WIHD v4.0 aggregated metrics from public data/ tables.
-suppressPackageStartupMessages(library(jsonlite))
+# Verification script for key CN-WIHD v4.2 summary statistics from public data/.
 
-data_dir <- "data"
-meta <- fromJSON(file.path(data_dir, "V4_SUMMARY_KEY_METRICS.json"))
-t01b <- read.csv(file.path(data_dir, "V4_T01b_terrestrial_blindspots_by_class.csv"))
-t07b <- read.csv(file.path(data_dir, "V4_T07b_crossborder_case_level_quantiles.csv"))
-t05e <- read.csv(file.path(data_dir, "V4_T05e_provincial_31_partial_corr_holm.csv"))
+suppressPackageStartupMessages({
+  library(jsonlite)
+})
 
-cat("=== CN-WIHD v4.0 Public Metric Verification ===\n")
-cat(sprintf("Strictly terrestrial vertebrates: %d (marine excluded: %d)\n",
-            meta$terrestrial_species_total, meta$marine_species_excluded))
-cat(sprintf("Verified 2021 protected terrestrial species: %d (legacy: %d)\n",
-            meta$verified_law21_terrestrial, meta$legacy_law21_terrestrial))
-cat(sprintf("Observed hunted unprotected: %d / %d (observed triple blind: %d)\n",
-            meta$obs_hunted_unprotected, meta$obs_hunted_terrestrial, meta$obs_hunted_triple_blind))
-cat(sprintf("Unbiased 126-mo bilingual panel: %d species\n", meta$unbiased_bilingual_126_panel_species))
-cat(sprintf("Dual-solver max diff (br vs fnb): %.2e\n", meta$dual_solver_max_diff))
-print(t05e[, c("metric", "r", "p_holm", "loo_min_r", "loo_max_r")])
-print(subset(t07b, scenario == "single_row" & term %in% c("tau_50", "tau_90", "q90_minus_q50"))[, c("outcome", "n_cases", "term", "estimate", "lo_95", "hi_95")])
+data_dir <- file.path("data")
+stopifnot(dir.exists(data_dir))
+
+t01b <- read.csv(file.path(data_dir, "V42_T01b_terrestrial_blindspots_reconciled_cites.csv"))
+t02f <- read.csv(file.path(data_dir, "V42_T02f_phylopath_4class_averaged_paths.csv"))
+t03b <- read.csv(file.path(data_dir, "V42_T03b_camera_trap_footprint_vs_judicial_contrast.csv"))
+t04a <- read.csv(file.path(data_dir, "V42_T04a_wiki_2020_utilization_heterogeneity.csv"))
+t05a <- read.csv(file.path(data_dir, "V42_T05a_provincial_31_pop_confounding_corrected.csv"))
+t07  <- read.csv(file.path(data_dir, "V42_T07_sentencing_quantiles_hardened_2000boot.csv"))
+
+tot <- subset(t01b, class_name == "All_Terrestrial_Vertebrates")
+cat(sprintf("Terrestrial species: %d | Verified 2021 law: %d | CITES: %d | Obs hunted: %d | Unprotected: %d | Obs triple blind: %d | Pred-only blind: %d\n",
+            tot$n_terrestrial, tot$verified_law21_terr, tot$cites_reconciled_terr,
+            tot$n_obs_hunted_terr, tot$obs_hunted_unprotected_n,
+            tot$obs_hunted_triple_blind_n, tot$pred_only_triple_blind_n))
+
+m_th <- subset(t02f, class == "Mammalia" & from == "T" & to == "H")
+m_ut <- subset(t02f, class == "Mammalia" & from == "U" & to == "T")
+cat(sprintf("Mammalia phylopath (n=%d, C=%.2f, P=%.3f): U->T = %+.3f; T->H = %+.3f\n",
+            m_th$n_species, m_th$top_C, m_th$top_P, m_ut$coef, m_th$coef))
+
+q_tot <- subset(t07, spec == "TotalMoney_FinePlusForfeit_LegalCovs" & term == "tau_50")
+q_pri <- subset(t07, spec == "Prison_InclLife240_Base" & term == "q90_minus_q50")
+cat(sprintf("Fine+forfeiture median elasticity (n=%d): %.3f [%.3f, %.3f]\n",
+            q_tot$n_cases, q_tot$estimate, q_tot$lo_95, q_tot$hi_95))
+cat(sprintf("Imprisonment q90-q50 incl. life=240m (n=%d): %.3f [%.3f, %.3f]\n",
+            q_pri$n_cases, q_pri$estimate, q_pri$lo_95, q_pri$hi_95))
+
+cat("Verification completed successfully.\n")
