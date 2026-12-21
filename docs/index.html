@@ -3,68 +3,69 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CN-WIHD v4.0 | Structural Blind Spots, Market Restructuring and Sentencing Asymmetry in China's Wildlife Governance</title>
+<title>CN-WIHD v4.1 | China Wildlife Hunting and Trade Governance Synthesis</title>
 <style>
   :root {
-    --ink: #1E2329; --sub: #55606C; --bg: #F7F9FB; --card: #FFFFFF; --line: #E2E8F0;
-    --steel: #2F5A88; --sage: #3F8685; --clay: #C2554D; --ochre: #CF9645;
+    --paper: #F7F6F2; --card: #FFFFFF; --ink: #1D2228; --sub: #545E69; --rule: #DFDDD6;
+    --steel: #2C557E; --sage: #3D7D7B; --clay: #B84F47; --ochre: #BA843B;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
-  header { background: linear-gradient(135deg, #1A2B3C 0%, #2F5A88 100%); color: #FFF; padding: 3.2rem 1.5rem 2.6rem; border-bottom: 4px solid var(--sage); }
-  .wrap { max-width: 1180px; margin: 0 auto; }
-  .kicker { font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: #B9D4EC; font-weight: 700; margin-bottom: 0.6rem; }
-  h1 { font-size: 2.05rem; line-height: 1.25; font-weight: 700; max-width: 960px; margin-bottom: 0.9rem; }
-  .subtitle { color: #DCE8F4; max-width: 900px; font-size: 1.02rem; margin-bottom: 1.4rem; }
-  .meta-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.85rem; }
-  .meta-pill { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22); padding: 0.32rem 0.75rem; border-radius: 4px; color: #F0F6FC; text-decoration: none; }
-  .meta-pill:hover { background: rgba(255,255,255,0.22); }
-  nav { background: #FFF; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 40; }
-  nav .wrap { display: flex; gap: 1.4rem; overflow-x: auto; padding: 0.75rem 1.5rem; }
-  nav a { color: var(--sub); text-decoration: none; font-size: 0.88rem; font-weight: 600; white-space: nowrap; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.62; }
+  h1, h2, h3, .serif { font-family: Georgia, "Times New Roman", serif; }
+  header { background: #FFFFFF; border-bottom: 1px solid var(--rule); padding: 2.8rem 1.5rem 2.2rem; }
+  .wrap { max-width: 1140px; margin: 0 auto; }
+  .kicker { font-size: 0.76rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--steel); font-weight: 700; margin-bottom: 0.65rem; }
+  h1 { font-size: 2.15rem; line-height: 1.24; font-weight: 700; color: var(--ink); max-width: 920px; margin-bottom: 0.9rem; }
+  .lead { font-size: 1.02rem; color: var(--sub); max-width: 880px; margin-bottom: 1.35rem; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; font-size: 0.85rem; color: var(--sub); border-top: 1px solid var(--rule); padding-top: 0.95rem; }
+  .meta-row a { color: var(--steel); text-decoration: none; font-weight: 600; }
+  .meta-row a:hover { text-decoration: underline; }
+  nav { background: rgba(247,246,242,0.96); border-bottom: 1px solid var(--rule); position: sticky; top: 0; z-index: 40; backdrop-filter: blur(6px); }
+  nav .wrap { display: flex; gap: 1.5rem; overflow-x: auto; padding: 0.7rem 1.5rem; }
+  nav a { color: var(--sub); text-decoration: none; font-size: 0.86rem; font-weight: 600; white-space: nowrap; }
   nav a:hover { color: var(--steel); }
   main { padding: 2.2rem 1.5rem 4rem; }
-  section { margin-bottom: 3rem; }
-  h2 { font-size: 1.42rem; color: var(--ink); border-left: 4px solid var(--steel); padding-left: 0.75rem; margin-bottom: 1.1rem; }
-  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.6rem; }
-  .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1.15rem 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.03); }
-  .kpi .num { font-size: 1.68rem; font-weight: 800; color: var(--steel); line-height: 1.2; }
+  section { margin-bottom: 3.1rem; }
+  h2 { font-size: 1.48rem; color: var(--ink); padding-bottom: 0.45rem; border-bottom: 2px solid var(--ink); margin-bottom: 1.25rem; display: flex; justify-content: space-between; align-items: baseline; }
+  h2 small { font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif; font-size: 0.78rem; color: var(--sub); font-weight: 500; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 0.95rem; }
+  .kpi { background: var(--card); border: 1px solid var(--rule); padding: 1.05rem 1.15rem; }
+  .kpi .num { font-family: Georgia, serif; font-size: 1.72rem; font-weight: 700; color: var(--steel); line-height: 1.15; }
   .kpi .num.clay { color: var(--clay); }
   .kpi .num.sage { color: var(--sage); }
-  .kpi .lbl { font-size: 0.84rem; font-weight: 600; color: var(--ink); margin-top: 0.35rem; }
+  .kpi .lbl { font-size: 0.85rem; font-weight: 700; margin-top: 0.35rem; }
   .kpi .sub { font-size: 0.78rem; color: var(--sub); margin-top: 0.25rem; }
-  .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
-  .pillar { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--steel); border-radius: 6px; padding: 1.15rem; }
-  .pillar.p2 { border-top-color: var(--sage); }
-  .pillar.p3 { border-top-color: var(--ochre); }
-  .pillar.p4 { border-top-color: var(--clay); }
-  .pillar h3 { font-size: 1.0rem; margin-bottom: 0.45rem; }
-  .pillar p { font-size: 0.87rem; color: var(--sub); }
-  .filter-bar { display: flex; gap: 0.5rem; margin-bottom: 1.1rem; }
-  .btn { border: 1px solid var(--line); background: #FFF; color: var(--ink); padding: 0.42rem 0.9rem; border-radius: 5px; font-size: 0.84rem; font-weight: 600; cursor: pointer; }
-  .btn.active { background: var(--steel); color: #FFF; border-color: var(--steel); }
+  .framework-box { background: var(--card); border: 1px solid var(--rule); padding: 1.3rem 1.4rem; }
+  .framework-svg { width: 100%; height: auto; display: block; }
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.1rem; align-items: center; }
+  .btn { border: 1px solid var(--rule); background: #FFF; color: var(--ink); padding: 0.4rem 0.85rem; font-size: 0.83rem; font-weight: 600; cursor: pointer; }
+  .btn.active { background: var(--ink); color: #FFF; border-color: var(--ink); }
+  .search-inp { border: 1px solid #C8C4BA; background: #FFF; padding: 0.42rem 0.75rem; font-size: 0.85rem; min-width: 240px; }
   .fig-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(490px, 1fr)); gap: 1.25rem; }
-  .fig-card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
-  .fig-head { padding: 0.9rem 1.1rem 0.5rem; }
-  .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.16rem 0.48rem; border-radius: 3px; margin-bottom: 0.35rem; }
-  .badge-main { background: #EBF2F9; color: var(--steel); }
-  .badge-ed { background: #EEF5F5; color: var(--sage); }
-  .fig-head h3 { font-size: 0.96rem; line-height: 1.35; }
+  .fig-card { background: var(--card); border: 1px solid var(--rule); display: flex; flex-direction: column; }
+  .fig-head { padding: 0.9rem 1.1rem 0.45rem; }
+  .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.14rem 0.45rem; margin-bottom: 0.35rem; }
+  .badge-main { background: #EBF1F7; color: var(--steel); }
+  .badge-ed { background: #ECF4F4; color: var(--sage); }
+  .fig-head h3 { font-size: 1.0rem; line-height: 1.32; }
   .fig-img-wrap { padding: 0.4rem 0.8rem; background: #FFF; cursor: zoom-in; }
-  .fig-img-wrap img { width: 100%; height: auto; display: block; border: 1px solid #EEF1F5; border-radius: 4px; }
-  .fig-cap { padding: 0.65rem 1.1rem 1rem; font-size: 0.82rem; color: var(--sub); border-top: 1px solid #F1F5F9; }
-  .table-card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1.1rem; overflow-x: auto; margin-bottom: 1.2rem; }
-  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
-  th, td { text-align: left; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--line); }
-  th { background: #F8FAFC; color: var(--ink); font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; }
-  .data-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 0.45rem 1.2rem; list-style: none; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1.1rem 1.3rem; font-size: 0.84rem; }
-  .data-list a { color: var(--steel); text-decoration: none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem; }
+  .fig-img-wrap img { width: 100%; height: auto; display: block; border: 1px solid #ECEAE3; }
+  .fig-cap { padding: 0.65rem 1.1rem 1rem; font-size: 0.83rem; color: var(--sub); border-top: 1px solid #F0EFEA; }
+  .table-card { background: var(--card); border: 1px solid var(--rule); padding: 1.15rem; overflow-x: auto; margin-bottom: 1.2rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+  th, td { text-align: left; padding: 0.52rem 0.68rem; border-bottom: 1px solid #ECEAE3; }
+  th { background: #F4F3EE; color: var(--ink); font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); }
+  tr.row-total td { font-weight: 700; background: #F4F6F9; border-top: 1px solid var(--ink); }
+  tr.row-highlight td { background: #FBF1F0; font-weight: 600; }
+  .scroll-wrap { max-height: 390px; overflow-y: auto; border-bottom: 1px solid var(--rule); }
+  .data-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 0.45rem 1.2rem; list-style: none; background: var(--card); border: 1px solid var(--rule); padding: 1.15rem 1.3rem; }
+  .data-list a { color: var(--steel); text-decoration: none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.79rem; }
   .data-list a:hover { text-decoration: underline; }
-  footer { border-top: 1px solid var(--line); background: #FFF; padding: 1.8rem 1.5rem; font-size: 0.83rem; color: var(--sub); }
-  .lightbox { display: none; position: fixed; inset: 0; background: rgba(18,22,28,0.88); z-index: 999; align-items: center; justify-content: center; flex-direction: column; padding: 1.5rem; }
+  footer { border-top: 1px solid var(--rule); background: #FFFFFF; padding: 1.8rem 1.5rem; font-size: 0.83rem; color: var(--sub); }
+  .lightbox { display: none; position: fixed; inset: 0; background: rgba(20,22,26,0.9); z-index: 999; align-items: center; justify-content: center; flex-direction: column; padding: 1.5rem; }
   .lightbox.open { display: flex; }
-  .lightbox img { max-width: 94vw; max-height: 84vh; background: #FFF; border-radius: 6px; padding: 6px; }
-  .lightbox-cap { color: #E2E8F0; margin-top: 0.8rem; font-size: 0.9rem; text-align: center; max-width: 880px; }
+  .lightbox img { max-width: 94vw; max-height: 84vh; background: #FFF; padding: 6px; }
+  .lightbox-cap { color: #E8E6DF; margin-top: 0.8rem; font-size: 0.9rem; text-align: center; max-width: 900px; }
   .lightbox-close { position: absolute; top: 1rem; right: 1.4rem; color: #FFF; font-size: 1.8rem; cursor: pointer; background: none; border: none; }
   @media (max-width: 640px) { .fig-grid { grid-template-columns: 1fr; } h1 { font-size: 1.55rem; } }
 </style>
@@ -72,67 +73,100 @@
 <body>
 <header>
   <div class="wrap">
-    <div class="kicker">CN-WIHD v4.0 &middot; Audited Multi-Source Synthesis Portal</div>
+    <div class="kicker">China Wildlife Illegal Hunting &amp; Trade Database (CN-WIHD v4.1) &middot; Open Research Portal</div>
     <h1>Structural blind spots, market restructuring and sentencing asymmetry in China's wildlife governance</h1>
-    <p class="subtitle">Four-class 2021 statutory reconciliation, 100% unbiased 3,071-species Wikipedia census, 336 prefectural verdict cross-validation, 158 standardized camera-trap surveys, 16-year demand phenology, 691 retail venues, four-platform coded-evasion audits and 510 deduplicated cross-border smuggling cases.</p>
-    <div class="meta-bar">
-      <span class="meta-pill">Author: Chenchen Ding (Peking University / IIASA)</span>
-      <span class="meta-pill">ORCID: 0000-0001-6706-7996</span>
-      <a class="meta-pill" href="https://github.com/dingchenchen6/cn-wihd-portal" target="_blank" rel="noopener">GitHub Data &amp; Code Repository</a>
-      <span class="meta-pill">Release: v4.0 (Audited Zero-Defect Edition)</span>
+    <p class="lead">An empirical synthesis integrating a four-class statutory reconciliation of China's 2021 protection list, a uniform 3,071-species Wikipedia census, 336 prefectural verdict cross-validation, 158 standardized camera-trap surveys, 16-year demand seasonality, 691 geocoded retail venues, four-platform moderation experiments and 510 deduplicated cross-border smuggling cases.</p>
+    <div class="meta-row">
+      <span><strong>Author:</strong> Chenchen Ding (Peking University / IIASA)</span>
+      <span><strong>ORCID:</strong> <a href="https://orcid.org/0000-0001-6706-7996" target="_blank" rel="noopener">0000-0001-6706-7996</a></span>
+      <span><strong>Repository:</strong> <a href="https://github.com/dingchenchen6/cn-wihd-portal" target="_blank" rel="noopener">github.com/dingchenchen6/cn-wihd-portal</a></span>
+      <span><strong>Contact:</strong> chenchen.ding@pku.edu.cn</span>
     </div>
   </div>
 </header>
 
 <nav>
   <div class="wrap">
-    <a href="#overview">Overview</a>
-    <a href="#pillars">Four Pillars</a>
+    <a href="#framework">Conceptual Framework</a>
+    <a href="#metrics">Core Findings</a>
     <a href="#figures">Figures (4 Main + 4 ED)</a>
-    <a href="#tables">Audited Data Tables</a>
-    <a href="#downloads">Open Data &amp; Provenance</a>
+    <a href="#blind95">95 Blind-Spot Explorer</a>
+    <a href="#tables">Summary Tables</a>
+    <a href="#downloads">Open Data</a>
   </div>
 </nav>
 
 <main class="wrap">
-  <section id="overview">
-    <h2>Key Audited Metrics (CN-WIHD v4.0)</h2>
-    <div class="kpi-grid">
-      <div class="kpi"><div class="num">3,012</div><div class="lbl">Strictly Terrestrial Vertebrates</div><div class="sub">59 marine species explicitly excluded; 620 verified 2021 key protected (246/246 audit resolved)</div></div>
-      <div class="kpi"><div class="num clay">66.1%</div><div class="lbl">Observed Hunted Unprotected</div><div class="sub">403 of 610 observed hunted terrestrial species lack 2021 key protection; 95 in observed triple blind spots</div></div>
-      <div class="kpi"><div class="num sage">100%</div><div class="lbl">Unbiased 3,071-Species Census</div><div class="sub">2,716 unique zh.wikipedia pages (625,289 monthly rows); removes 2.8x legacy subsampling artefact</div></div>
-      <div class="kpi"><div class="num clay">-0.323</div><div class="lbl">Camera-Trap Hunted Slope</div><div class="sub">158 standardized surveys (2,105 rows); 95% CI [-0.653, +0.008] crosses zero; drifts to +0.225 at &ge;25 km</div></div>
-      <div class="kpi"><div class="num">19 / 25</div><div class="lbl">Holm-Significant Seasonal Terms</div><div class="sub">16-year Baidu clock; 31-province partial r = 0.42-0.51 (all Holm P &le; 0.033, ctrl GBIF &amp; GDP)</div></div>
-      <div class="kpi"><div class="num clay">-33.3 pp</div><div class="lbl">Coded Moderation Drop</div><div class="sub">24-parent equal-weighted experiment on Taobao &amp; Xiaohongshu; 30/31 capitals host reptile cafes</div></div>
-      <div class="kpi"><div class="num clay">0.544</div><div class="lbl">Case-Level Fine Elasticity</div><div class="sub">264 independent cases (ln-ln); imprisonment q90-q50 contrast = -0.101 (95% CI -0.173 to -0.020)</div></div>
-      <div class="kpi"><div class="num sage">+2.54%</div><div class="lbl">Unbiased Bilingual Attention Shift</div><div class="sub">1,561 balanced terrestrial species (196,686 rows); P = 0.51 (null durable post-2020 shift)</div></div>
+  <section id="framework">
+    <h2>Four Linked Governance Mismatches <small>Conceptual framework linking empirical diagnosis to GBF Target 5 levers</small></h2>
+    <div class="framework-box">
+      <svg class="framework-svg" viewBox="0 0 1080 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four structural mismatches in China wildlife governance">
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#545E69"/>
+          </marker>
+        </defs>
+        <rect x="10" y="18" width="242" height="132" fill="#F4F7FA" stroke="#2C557E" stroke-width="1.8"/>
+        <text x="24" y="42" font-family="Georgia,serif" font-size="13.5" font-weight="700" fill="#2C557E">1. Species Coverage</text>
+        <text x="24" y="64" font-family="Arial,sans-serif" font-size="11.5" fill="#1D2228">620 verified 2021 terrestrial</text>
+        <text x="24" y="81" font-family="Arial,sans-serif" font-size="11.5" fill="#1D2228">403/610 hunted lack key law</text>
+        <text x="24" y="98" font-family="Arial,sans-serif" font-size="11.5" fill="#B84F47" font-weight="700">95 observed triple blind spots</text>
+        <text x="24" y="116" font-family="Arial,sans-serif" font-size="11" fill="#545E69">Widespread, large, accessible</text>
+        <text x="24" y="132" font-family="Arial,sans-serif" font-size="11" fill="#545E69">targets vs IUCN threat bias</text>
+
+        <line x1="252" y1="84" x2="278" y2="84" stroke="#545E69" stroke-width="1.5" marker-end="url(#arr)"/>
+
+        <rect x="282" y="18" width="242" height="132" fill="#F2F7F7" stroke="#3D7D7B" stroke-width="1.8"/>
+        <text x="296" y="42" font-family="Georgia,serif" font-size="13.5" font-weight="700" fill="#3D7D7B">2. Spatial &amp; Ecological</text>
+        <text x="296" y="64" font-family="Arial,sans-serif" font-size="11.5" fill="#1D2228">336 prefectures (9,126 cases)</text>
+        <text x="296" y="81" font-family="Arial,sans-serif" font-size="11.5" fill="#1D2228">158 standardized camera sites</text>
+        <text x="296" y="98" font-family="Arial,sans-serif" font-size="11.5" fill="#B84F47" font-weight="700">Hunted slope -0.323 (CI crosses 0)</text>
+        <text x="296" y="116" font-family="Arial,sans-serif" font-size="11" fill="#545E69">Border drift (+0.225 at &ge;25 km)</text>
+        <text x="296" y="132" font-family="Arial,sans-serif" font-size="11" fill="#545E69">Reserve livestock &amp; dog intrusion</text>
+
+        <line x1="524" y1="84" x2="550" y2="84" stroke="#545E69" stroke-width="1.5" marker-end="url(#arr)"/>
+
+        <rect x="554" y="18" width="242" height="132" fill="#FAF6EF" stroke="#BA843B" stroke-width="1.8"/>
+        <text x="568" y="42" font-family="Georgia,serif" font-size="13.5" font-weight="700" fill="#9A6A24">3. Market &amp; Platforms</text>
+        <text x="568" y="64" font-family="Arial,sans-serif" font-size="11.5" fill="#1D2228">Fur -80.0%; Catering 97.9:1</text>
+        <text x="568" y="81" font-family="Arial,sans-serif" font-size="11.5" fill="#1D2228">Reptile cafes in 30/31 capitals</text>
+        <text x="568" y="98" font-family="Arial,sans-serif" font-size="11.5" fill="#B84F47" font-weight="700">Coded terms cut moderation -33.3 pp</text>
+        <text x="568" y="116" font-family="Arial,sans-serif" font-size="11" fill="#545E69">19/25 seasonal demand clock</text>
+        <text x="568" y="132" font-family="Arial,sans-serif" font-size="11" fill="#545E69">31-prov partial r = 0.42-0.51</text>
+
+        <line x1="796" y1="84" x2="822" y2="84" stroke="#545E69" stroke-width="1.5" marker-end="url(#arr)"/>
+
+        <rect x="826" y="18" width="244" height="132" fill="#FBF2F1" stroke="#B84F47" stroke-width="1.8"/>
+        <text x="840" y="42" font-family="Georgia,serif" font-size="13.5" font-weight="700" fill="#B84F47">4. Courts &amp; Attention</text>
+        <text x="840" y="64" font-family="Arial,sans-serif" font-size="11.5" fill="#1D2228">510 unique smuggling cases</text>
+        <text x="840" y="81" font-family="Arial,sans-serif" font-size="11.5" fill="#1D2228">Fine median elasticity 0.544</text>
+        <text x="840" y="98" font-family="Arial,sans-serif" font-size="11.5" fill="#B84F47" font-weight="700">Prison q90 flattening (-0.101)</text>
+        <text x="840" y="116" font-family="Arial,sans-serif" font-size="11" fill="#545E69">Robust across 4 definitions</text>
+        <text x="840" y="132" font-family="Arial,sans-serif" font-size="11" fill="#545E69">Unbiased Wiki null (+2.54%)</text>
+
+        <rect x="10" y="176" width="1060" height="58" fill="#1D2228"/>
+        <text x="26" y="199" font-family="Georgia,serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Targeted GBF Target 5 Governance Levers:</text>
+        <text x="26" y="220" font-family="Arial,sans-serif" font-size="11.5" fill="#DFDDD6">Dynamic evidence-triggered watchlists   |   Seasonally timed flyway &amp; reserve patrols   |   Semantic platform lexicons &amp; exotic pet traceability   |   Value-proportional upper-tier sentencing</text>
+      </svg>
     </div>
   </section>
 
-  <section id="pillars">
-    <h2>Four Linked Structural Mismatches</h2>
-    <div class="pillars">
-      <div class="pillar p1">
-        <h3>1. Species Coverage &amp; Trait Mismatch</h3>
-        <p>Four-class official 2021 PDF and GBIF reconciliation recovered amphibian (0 to 86) and reptile (0 to 62) protection, yet 66.1% of observed hunted terrestrial vertebrates remain unprotected because domestic hunting targets widespread, large-bodied, market-accessible species rather than IUCN threatened status.</p>
-      </div>
-      <div class="pillar p2">
-        <h3>2. Judicial-to-Ecological Mismatch</h3>
-        <p>31-fold leave-one-province-out cross-validation reveals wide out-of-province calibration spread across 336 prefectures, and 158 standardized camera-trap surveys confirm that prefectural verdict hotspots do not directly track field large-mammal declines, while cameras directly detect reserve livestock and dog intrusion.</p>
-      </div>
-      <div class="pillar p3">
-        <h3>3. Market Restructuring &amp; Coded Evasion</h3>
-        <p>Commercial fur harvests fell 80.0% (2018-2023) and urban catering shifted 97.9:1 toward mountain-food substitutes, yet reptile cafes spread to 30 of 31 capitals, 19/25 Baidu demand terms remain seasonal, and coded slang eliminates moderation on Taobao and Xiaohongshu.</p>
-      </div>
-      <div class="pillar p4">
-        <h3>4. Sentencing Asymmetry &amp; Attention Limits</h3>
-        <p>Deduplicated ln-ln quantile regressions across 510 cross-border cases confirm sub-proportional criminal fines and upper-tail imprisonment flattening across all four case definitions (dual solvers agree within 1.38e-8), paired with a null durable post-2020 bilingual Wikipedia shift.</p>
-      </div>
+  <section id="metrics">
+    <h2>Core Audited Estimates <small>All figures trace directly to public CSVs in data/</small></h2>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="num">3,012</div><div class="lbl">Terrestrial Native Vertebrates</div><div class="sub">59 marine taxa separated; 620 verified 2021 key protected (246/246 audit resolved)</div></div>
+      <div class="kpi"><div class="num clay">66.1%</div><div class="lbl">Observed Hunted Unprotected</div><div class="sub">403 of 610 observed hunted terrestrial species lack 2021 key law; 95 in observed triple blind spots</div></div>
+      <div class="kpi"><div class="num sage">100%</div><div class="lbl">Unbiased 3,071-Species Census</div><div class="sub">2,716 unique zh.wikipedia pages (625,289 monthly rows); removes 2.8x targeted sampling artefact</div></div>
+      <div class="kpi"><div class="num clay">-0.323</div><div class="lbl">Camera-Trap Hunted Slope</div><div class="sub">158 standardized surveys (2,105 rows); 95% CI [-0.653, +0.008]; drifts to +0.225 at &ge;25 km</div></div>
+      <div class="kpi"><div class="num">19 / 25</div><div class="lbl">Seasonal Baidu Demand Terms</div><div class="sub">Holm P &lt; 0.05; 31-province partial r = 0.42-0.51 controlling for GBIF effort and GDP</div></div>
+      <div class="kpi"><div class="num clay">-33.3 pp</div><div class="lbl">Coded Moderation Drop</div><div class="sub">24-parent equal-weighted experiment on Taobao &amp; Xiaohongshu; reptile cafes in 30/31 capitals</div></div>
+      <div class="kpi"><div class="num clay">0.544</div><div class="lbl">Case-Level Fine Elasticity</div><div class="sub">264 unique cases (ln-ln); imprisonment q90-q50 contrast = -0.101 (95% CI -0.173 to -0.020)</div></div>
+      <div class="kpi"><div class="num sage">+2.54%</div><div class="lbl">Unbiased Bilingual Wiki Shift</div><div class="sub">1,561 balanced terrestrial species (196,686 rows); P = 0.51 (no durable post-2020 shift)</div></div>
     </div>
   </section>
 
   <section id="figures">
-    <h2>Publication Figures (Click Any Figure to Zoom)</h2>
+    <h2>Publication Figures <small>4 Main Figures + 4 Extended Data Figures (click to inspect)</small></h2>
     <div class="filter-bar">
       <button class="btn active" onclick="filterFigs('all', this)">All Figures (8)</button>
       <button class="btn" onclick="filterFigs('main', this)">Main Figures (1-4)</button>
@@ -147,7 +181,7 @@
       <div class="fig-img-wrap" onclick="openLightbox('assets/Fig1_unbiased_species_blindspots_and_traits.png', 'Figure 1: Unbiased 3,071-species census, 2021 statutory recovery & trait mismatch')">
         <img src="assets/Fig1_unbiased_species_blindspots_and_traits.png" alt="Unbiased 3,071-species census, 2021 statutory recovery & trait mismatch" loading="lazy">
       </div>
-      <p class="fig-cap">Removing 1-in-3 subsampling bias reveals 94.5-98.4% unique Wikipedia coverage alongside a 10.6x readership cliff; 403/610 observed hunted terrestrial vertebrates (66.1%) remain outside 2021 key protection, with 95 in observed triple blind spots.</p>
+      <p class="fig-cap">Uniform querying across all 3,071 native vertebrates removes a 2.8-fold targeted subsampling artefact (94.5-98.4% unique coverage vs 10.6x readership cliff). Even after reconciling all four classes against the 2021 national list (620 protected terrestrial species), 403 of 610 observed hunted terrestrial species (66.1%) lack key protection and 95 sit in observed triple blind spots.</p>
     </article>
     <article class="fig-card" data-group="main">
       <div class="fig-head">
@@ -157,7 +191,7 @@
       <div class="fig-img-wrap" onclick="openLightbox('assets/Fig2_spatial_mismatch_courtrooms_to_cameras.png', 'Figure 2: Judicial hotspots decouple from spatial calibration & camera-trap abundance')">
         <img src="assets/Fig2_spatial_mismatch_courtrooms_to_cameras.png" alt="Judicial hotspots decouple from spatial calibration & camera-trap abundance" loading="lazy">
       </div>
-      <p class="fig-cap">GS(2024)0650 map of 336 prefectures (9,126 verdicts) and 158 standardized camera surveys; 31-fold LOPO shows calibration spread (MAE 34.5) and camera-trap hunted slopes cross zero (-0.323, 95% CI -0.653 to 0.008) with strong border-distance drift.</p>
+      <p class="fig-cap">GS(2024)0650 map of 336 prefectures (9,126 verdicts) and 158 standardized camera surveys. Out-of-province 31-fold LOPO shows wide calibration spread (MAE 34.5), while hunted large-mammal slopes cross zero (-0.323, 95% CI -0.653 to 0.008) and drift to +0.225 beyond 25 km from borders.</p>
     </article>
     <article class="fig-card" data-group="main">
       <div class="fig-head">
@@ -167,7 +201,7 @@
       <div class="fig-img-wrap" onclick="openLightbox('assets/Fig3_market_restructuring_phenology_and_governance_gaps.png', 'Figure 3: Market restructuring, 16-year demand clock & coded moderation gaps')">
         <img src="assets/Fig3_market_restructuring_phenology_and_governance_gaps.png" alt="Market restructuring, 16-year demand clock & coded moderation gaps" loading="lazy">
       </div>
-      <p class="fig-cap">19/25 Baidu series show Holm-significant monthly seasonality; provincial demand couples with hunting (r=0.51), Taobao origins (r=0.44) and smuggling (r=0.42); CLIA fur fell 80.0%, catering shifted 97.9:1, reptile cafes reached 30/31 capitals, and coded terms cut moderation by 33.3 pp on Taobao and Xiaohongshu.</p>
+      <p class="fig-cap">19 of 25 Baidu demand series show Holm-significant monthly seasonality; provincial demand couples with hunting density (r=0.51), Taobao origins (r=0.44) and smuggling (r=0.42). Post-2020 fur harvests fell 80.0% and catering shifted 97.9:1, yet reptile cafes reached 30 of 31 capitals and coded terms cut moderation by 33.3 pp on Taobao and Xiaohongshu.</p>
     </article>
     <article class="fig-card" data-group="main">
       <div class="fig-head">
@@ -177,7 +211,7 @@
       <div class="fig-img-wrap" onclick="openLightbox('assets/Fig4_sentencing_asymmetry_and_unbiased_attention.png', 'Figure 4: Case-level sentencing asymmetry & unbiased bilingual attention null')">
         <img src="assets/Fig4_sentencing_asymmetry_and_unbiased_attention.png" alt="Case-level sentencing asymmetry & unbiased bilingual attention null" loading="lazy">
       </div>
-      <p class="fig-cap">Deduplicated ln-ln quantile regressions (2,000 province clusters, br=fnb within 1.38e-8) show sub-proportional fines (median 0.544) and upper-tail imprisonment flattening (-0.101, 95% CI -0.173 to -0.020); 1,561 unbiased terrestrial species show no durable post-2020 Wikipedia shift (+2.54%, P=0.51).</p>
+      <p class="fig-cap">Deduplicated ln-ln quantile regressions across 510 cross-border cases (2,000 province clusters; dual solvers agree within 1.38e-8) reveal sub-proportional fines (median 0.544) and upper-tail imprisonment flattening (-0.101, 95% CI -0.173 to -0.020), alongside a null post-2020 bilingual Wikipedia shift across 1,561 unbiased species (+2.54%, P=0.51).</p>
     </article>
     <article class="fig-card" data-group="ed">
       <div class="fig-head">
@@ -187,7 +221,7 @@
       <div class="fig-img-wrap" onclick="openLightbox('assets/ED_Fig1_taxonomy_law_and_unbiased_views.png', 'Extended Data Fig. 1: 2021 statutory provenance, unbiased readership distributions & trait stability')">
         <img src="assets/ED_Fig1_taxonomy_law_and_unbiased_views.png" alt="2021 statutory provenance, unbiased readership distributions & trait stability" loading="lazy">
       </div>
-      <p class="fig-cap">Provenance of all 620 verified 2021 protected terrestrial vertebrates, unbiased monthly Wikipedia view distributions across 2,319 species, trait GLMM robustness and strict separation of observed (95) vs predicted-only (290) triple blind spots.</p>
+      <p class="fig-cap">Evidence provenance for all 620 verified 2021 protected terrestrial vertebrates, unbiased monthly Wikipedia view distributions across 2,319 species, trait GLMM robustness and strict separation of observed (95) vs predicted-only (290) blind spots.</p>
     </article>
     <article class="fig-card" data-group="ed">
       <div class="fig-head">
@@ -197,7 +231,7 @@
       <div class="fig-img-wrap" onclick="openLightbox('assets/ED_Fig2_spatial_cv_and_camera_diagnostics.png', 'Extended Data Fig. 2: 31-province LOPO totals, camera LOPO refits & direct reserve disturbance')">
         <img src="assets/ED_Fig2_spatial_cv_and_camera_diagnostics.png" alt="31-province LOPO totals, camera LOPO refits & direct reserve disturbance" loading="lazy">
       </div>
-      <p class="fig-cap">Provincial observed vs predicted totals, 5-model MAE/RMSE comparison, 22-province leave-one-out camera-trap influence and direct reserve-level livestock, human and dog abundance distributions.</p>
+      <p class="fig-cap">Observed vs LOPO predicted provincial totals, 5-model MAE comparison, 22-province leave-one-out camera influence and direct reserve-level livestock, human and dog detections.</p>
     </article>
     <article class="fig-card" data-group="ed">
       <div class="fig-head">
@@ -207,7 +241,7 @@
       <div class="fig-img-wrap" onclick="openLightbox('assets/ED_Fig3_baidu_welch_taobao_and_lemis.png', 'Extended Data Fig. 3: Baidu keyword shifts, provincial LOO stability, Taobao origins & LEMIS units')">
         <img src="assets/ED_Fig3_baidu_welch_taobao_and_lemis.png" alt="Baidu keyword shifts, provincial LOO stability, Taobao origins & LEMIS units" loading="lazy">
       </div>
-      <p class="fig-cap">Keyword-level post-2020 Baidu shifts (7 consumption vs 6 policy terms), 31-province partial correlation LOO ranges, top 15 Taobao origin provinces and strictly unit-separated US LEMIS China amphibian trade.</p>
+      <p class="fig-cap">Keyword-level post-2020 Baidu shifts (7 consumption vs 6 policy terms), 31-province partial correlation LOO envelopes, top 15 Taobao origin provinces and strictly unit-separated US LEMIS China amphibian trade.</p>
     </article>
     <article class="fig-card" data-group="ed">
       <div class="fig-head">
@@ -221,22 +255,43 @@
     </article></div>
   </section>
 
-  <section id="tables">
-    <h2>Audited Summary Tables</h2>
+  <section id="blind95">
+    <h2>Interactive Explorer: 95 Observed Triple Blind-Spot Species <small>Supplementary Table 2 (strictly terrestrial, verdict-confirmed hunted, unprotected, non-CITES, low digital visibility)</small></h2>
     <div class="table-card">
-      <h3 style="margin-bottom:0.6rem;font-size:0.98rem;">Table 1. Strictly Terrestrial Vertebrate Protection Recovery &amp; Unbiased Blind Spots (n = 3,012)</h3>
+      <div class="filter-bar">
+        <button class="btn active" onclick="setClassFilter('ALL', this)">All (95)</button>
+        <button class="btn" onclick="setClassFilter('Aves', this)">Aves (77)</button>
+        <button class="btn" onclick="setClassFilter('Amphibia', this)">Amphibia (9)</button>
+        <button class="btn" onclick="setClassFilter('Mammalia', this)">Mammalia (7)</button>
+        <button class="btn" onclick="setClassFilter('Reptilia', this)">Reptilia (2)</button>
+        <input class="search-inp" id="spSearch" type="text" placeholder="Filter by scientific name or family..." oninput="renderBlindTable()">
+        <span id="spCount" style="font-size:0.83rem;color:var(--sub);margin-left:auto;"></span>
+      </div>
+      <div class="scroll-wrap">
+        <table>
+          <thead><tr><th>Class</th><th>Order</th><th>Family</th><th>Scientific Name</th><th>IUCN</th><th>Range (km2)</th><th>Body Mass (g)</th><th>Unbiased zh Wiki (views/mo)</th></tr></thead>
+          <tbody id="blindBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="tables">
+    <h2>Audited Statistical Summary Tables <small>Supplementary Tables 1 &amp; 8</small></h2>
+    <div class="table-card">
+      <h3 style="margin-bottom:0.65rem;font-size:1.02rem;">Table 1. Strictly Terrestrial Vertebrate Protection Recovery and Unbiased Blind Spots (n = 3,012)</h3>
       <table>
         <thead><tr><th>Class</th><th>Terrestrial N</th><th>2021 Key Law (Old &rarr; Verified)</th><th>Observed Hunted</th><th>Unprotected Hunted</th><th>Observed Triple Blind</th><th>Predicted-Only Blind</th><th>Unbiased zh Wiki</th></tr></thead>
         <tbody><tr><td>Amphibia</td><td>538</td><td>0 &rarr; <strong>86</strong></td><td>46</td><td>36</td><td><strong>9</strong></td><td>45</td><td>74.5%</td></tr>
 <tr><td>Aves</td><td>1311</td><td>249 &rarr; <strong>357</strong></td><td>448</td><td>312</td><td><strong>77</strong></td><td>160</td><td>97.3%</td></tr>
 <tr><td>Mammalia</td><td>641</td><td>102 &rarr; <strong>115</strong></td><td>97</td><td>41</td><td><strong>7</strong></td><td>52</td><td>85.5%</td></tr>
 <tr><td>Reptilia</td><td>522</td><td>0 &rarr; <strong>62</strong></td><td>19</td><td>14</td><td><strong>2</strong></td><td>33</td><td>83.1%</td></tr>
-<tr style='font-weight:700;background:#F4F7FA'><td>All terrestrial vertebrates</td><td>3012</td><td>351 &rarr; <strong>620</strong></td><td>610</td><td>403</td><td><strong>95</strong></td><td>290</td><td>88.3%</td></tr>
+<tr class='row-total'><td>All terrestrial vertebrates</td><td>3012</td><td>351 &rarr; <strong>620</strong></td><td>610</td><td>403</td><td><strong>95</strong></td><td>290</td><td>88.3%</td></tr>
 </tbody>
       </table>
     </div>
     <div class="table-card">
-      <h3 style="margin-bottom:0.6rem;font-size:0.98rem;">Table 2. Case-Level Cross-Border Sentencing Elasticities (ln-ln, 2,000 Province-Cluster Bootstraps)</h3>
+      <h3 style="margin-bottom:0.65rem;font-size:1.02rem;">Table 2. Case-Level Cross-Border Sentencing Elasticities (ln-ln, 2,000 Province-Cluster Bootstraps)</h3>
       <table>
         <thead><tr><th>Case Aggregation Scenario</th><th>Outcome</th><th>Cases (n)</th><th>Quantile / Contrast</th><th>Elasticity</th><th>95% Cluster CI</th></tr></thead>
         <tbody><tr><td>Single-row (main)</td><td>Fine</td><td>264</td><td>Median (q50)</td><td>+0.544</td><td>[+0.432, +0.701]</td></tr>
@@ -244,40 +299,40 @@
 <tr><td>Single-row (main)</td><td>Fine</td><td>264</td><td>Contrast (q90 - q50)</td><td>+0.051</td><td>[-0.176, +0.154]</td></tr>
 <tr><td>Single-row (main)</td><td>Prison</td><td>285</td><td>Median (q50)</td><td>+0.378</td><td>[+0.306, +0.505]</td></tr>
 <tr><td>Single-row (main)</td><td>Prison</td><td>285</td><td>Upper tail (q90)</td><td>+0.276</td><td>[+0.225, +0.409]</td></tr>
-<tr style='background:#FDF3F2;font-weight:600'><td>Single-row (main)</td><td>Prison</td><td>285</td><td>Contrast (q90 - q50)</td><td>-0.101</td><td>[-0.173, -0.020]</td></tr>
+<tr class='row-highlight'><td>Single-row (main)</td><td>Prison</td><td>285</td><td>Contrast (q90 - q50)</td><td>-0.101</td><td>[-0.173, -0.020]</td></tr>
 <tr><td>Single-row 2014+</td><td>Fine</td><td>241</td><td>Median (q50)</td><td>+0.574</td><td>[+0.438, +0.754]</td></tr>
 <tr><td>Single-row 2014+</td><td>Fine</td><td>241</td><td>Upper tail (q90)</td><td>+0.597</td><td>[+0.362, +0.680]</td></tr>
 <tr><td>Single-row 2014+</td><td>Fine</td><td>241</td><td>Contrast (q90 - q50)</td><td>+0.024</td><td>[-0.180, +0.155]</td></tr>
 <tr><td>Single-row 2014+</td><td>Prison</td><td>262</td><td>Median (q50)</td><td>+0.396</td><td>[+0.304, +0.520]</td></tr>
 <tr><td>Single-row 2014+</td><td>Prison</td><td>262</td><td>Upper tail (q90)</td><td>+0.276</td><td>[+0.230, +0.409]</td></tr>
-<tr style='background:#FDF3F2;font-weight:600'><td>Single-row 2014+</td><td>Prison</td><td>262</td><td>Contrast (q90 - q50)</td><td>-0.119</td><td>[-0.173, -0.022]</td></tr>
+<tr class='row-highlight'><td>Single-row 2014+</td><td>Prison</td><td>262</td><td>Contrast (q90 - q50)</td><td>-0.119</td><td>[-0.173, -0.022]</td></tr>
 <tr><td>Incl. explicit totals</td><td>Fine</td><td>298</td><td>Median (q50)</td><td>+0.551</td><td>[+0.459, +0.735]</td></tr>
 <tr><td>Incl. explicit totals</td><td>Fine</td><td>298</td><td>Upper tail (q90)</td><td>+0.622</td><td>[+0.420, +0.695]</td></tr>
 <tr><td>Incl. explicit totals</td><td>Fine</td><td>298</td><td>Contrast (q90 - q50)</td><td>+0.071</td><td>[-0.141, +0.157]</td></tr>
 <tr><td>Incl. explicit totals</td><td>Prison</td><td>327</td><td>Median (q50)</td><td>+0.378</td><td>[+0.307, +0.490]</td></tr>
 <tr><td>Incl. explicit totals</td><td>Prison</td><td>327</td><td>Upper tail (q90)</td><td>+0.301</td><td>[+0.241, +0.409]</td></tr>
-<tr style='background:#FDF3F2;font-weight:600'><td>Incl. explicit totals</td><td>Prison</td><td>327</td><td>Contrast (q90 - q50)</td><td>-0.076</td><td>[-0.147, -0.016]</td></tr>
+<tr class='row-highlight'><td>Incl. explicit totals</td><td>Prison</td><td>327</td><td>Contrast (q90 - q50)</td><td>-0.076</td><td>[-0.147, -0.016]</td></tr>
 <tr><td>Summed components</td><td>Fine</td><td>355</td><td>Median (q50)</td><td>+0.529</td><td>[+0.461, +0.667]</td></tr>
 <tr><td>Summed components</td><td>Fine</td><td>355</td><td>Upper tail (q90)</td><td>+0.597</td><td>[+0.447, +0.680]</td></tr>
 <tr><td>Summed components</td><td>Fine</td><td>355</td><td>Contrast (q90 - q50)</td><td>+0.068</td><td>[-0.093, +0.156]</td></tr>
 <tr><td>Summed components</td><td>Prison</td><td>398</td><td>Median (q50)</td><td>+0.376</td><td>[+0.329, +0.458]</td></tr>
 <tr><td>Summed components</td><td>Prison</td><td>398</td><td>Upper tail (q90)</td><td>+0.317</td><td>[+0.248, +0.372]</td></tr>
-<tr style='background:#FDF3F2;font-weight:600'><td>Summed components</td><td>Prison</td><td>398</td><td>Contrast (q90 - q50)</td><td>-0.059</td><td>[-0.126, -0.017]</td></tr>
+<tr class='row-highlight'><td>Summed components</td><td>Prison</td><td>398</td><td>Contrast (q90 - q50)</td><td>-0.059</td><td>[-0.126, -0.017]</td></tr>
 </tbody>
       </table>
     </div>
   </section>
 
   <section id="downloads">
-    <h2>Open Audited Result Tables &amp; Reproducibility</h2>
-    <p style="font-size:0.88rem;color:var(--sub);margin-bottom:0.85rem;">All aggregated statistical tables below are strictly unit-separated, anonymized and directly linked to the public repository. Raw copyrighted sources and unpublished manuscript drafts are excluded from the public archive.</p>
-    <ul class="data-list"><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T01b_terrestrial_blindspots_by_class.csv' target='_blank' rel='noopener'>V4_T01b_terrestrial_blindspots_by_class.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T01c_unbiased_vs_legacy_sampling_bias.csv' target='_blank' rel='noopener'>V4_T01c_unbiased_vs_legacy_sampling_bias.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T02_trait_glmm_reconciled.csv' target='_blank' rel='noopener'>V4_T02_trait_glmm_reconciled.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T03b_prefecture_31fold_cv_metrics.csv' target='_blank' rel='noopener'>V4_T03b_prefecture_31fold_cv_metrics.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T03c_camera_trap_progressive_models.csv' target='_blank' rel='noopener'>V4_T03c_camera_trap_progressive_models.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T03d_camera_boundary_distance_sensitivity.csv' target='_blank' rel='noopener'>V4_T03d_camera_boundary_distance_sensitivity.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T03e_camera_protected_area_human_disturbance.csv' target='_blank' rel='noopener'>V4_T03e_camera_protected_area_human_disturbance.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T04a_unbiased_bilingual_wiki_2020_models.csv' target='_blank' rel='noopener'>V4_T04a_unbiased_bilingual_wiki_2020_models.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T05a_baidu_keyword_level_shifts.csv' target='_blank' rel='noopener'>V4_T05a_baidu_keyword_level_shifts.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T05c_baidu_25kw_phenology_holm.csv' target='_blank' rel='noopener'>V4_T05c_baidu_25kw_phenology_holm.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T05e_provincial_31_partial_corr_holm.csv' target='_blank' rel='noopener'>V4_T05e_provincial_31_partial_corr_holm.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06b_platform_24parent_summary.csv' target='_blank' rel='noopener'>V4_T06b_platform_24parent_summary.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06c_clia_fur_pelts_2018_2023.csv' target='_blank' rel='noopener'>V4_T06c_clia_fur_pelts_2018_2023.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06d_amap_31capitals_691pois.csv' target='_blank' rel='noopener'>V4_T06d_amap_31capitals_691pois.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06e_dianping_12cities_clean.csv' target='_blank' rel='noopener'>V4_T06e_dianping_12cities_clean.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06f_cites_china_source_separated_1981_2024.csv' target='_blank' rel='noopener'>V4_T06f_cites_china_source_separated_1981_2024.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06g_lemis_amphibians_unit_separated.csv' target='_blank' rel='noopener'>V4_T06g_lemis_amphibians_unit_separated.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T07b_crossborder_case_level_quantiles.csv' target='_blank' rel='noopener'>V4_T07b_crossborder_case_level_quantiles.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T07c_crossborder_dual_solver_check.csv' target='_blank' rel='noopener'>V4_T07c_crossborder_dual_solver_check.csv</a></li></ul>
+    <h2>Open Data Archive and Reproducibility <small>FAIR aggregated CSVs (strictly unit-separated and anonymized)</small></h2>
+    <p style="font-size:0.88rem;color:var(--sub);margin-bottom:0.85rem;">All aggregated tables below are archived in the public repository alongside verification code. Raw copyrighted sources, high-resolution poaching coordinates and unpublished manuscript drafts are excluded from the public archive.</p>
+    <ul class="data-list"><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_SI_full_model_params.csv' target='_blank' rel='noopener'>V4_SI_full_model_params.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T01b_terrestrial_blindspots_by_class.csv' target='_blank' rel='noopener'>V4_T01b_terrestrial_blindspots_by_class.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T01c_unbiased_vs_legacy_sampling_bias.csv' target='_blank' rel='noopener'>V4_T01c_unbiased_vs_legacy_sampling_bias.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T01d_observed_95_triple_blind_spot_species.csv' target='_blank' rel='noopener'>V4_T01d_observed_95_triple_blind_spot_species.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T02_trait_glmm_reconciled.csv' target='_blank' rel='noopener'>V4_T02_trait_glmm_reconciled.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T03b_prefecture_31fold_cv_metrics.csv' target='_blank' rel='noopener'>V4_T03b_prefecture_31fold_cv_metrics.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T03c_camera_trap_progressive_models.csv' target='_blank' rel='noopener'>V4_T03c_camera_trap_progressive_models.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T03d_camera_boundary_distance_sensitivity.csv' target='_blank' rel='noopener'>V4_T03d_camera_boundary_distance_sensitivity.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T03e_camera_protected_area_human_disturbance.csv' target='_blank' rel='noopener'>V4_T03e_camera_protected_area_human_disturbance.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T04a_unbiased_bilingual_wiki_2020_models.csv' target='_blank' rel='noopener'>V4_T04a_unbiased_bilingual_wiki_2020_models.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T05a_baidu_keyword_level_shifts.csv' target='_blank' rel='noopener'>V4_T05a_baidu_keyword_level_shifts.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T05c_baidu_25kw_phenology_holm.csv' target='_blank' rel='noopener'>V4_T05c_baidu_25kw_phenology_holm.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T05e_provincial_31_partial_corr_holm.csv' target='_blank' rel='noopener'>V4_T05e_provincial_31_partial_corr_holm.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06b_platform_24parent_summary.csv' target='_blank' rel='noopener'>V4_T06b_platform_24parent_summary.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06c_clia_fur_pelts_2018_2023.csv' target='_blank' rel='noopener'>V4_T06c_clia_fur_pelts_2018_2023.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06d_amap_31capitals_691pois.csv' target='_blank' rel='noopener'>V4_T06d_amap_31capitals_691pois.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06e_dianping_12cities_clean.csv' target='_blank' rel='noopener'>V4_T06e_dianping_12cities_clean.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06f_cites_china_source_separated_1981_2024.csv' target='_blank' rel='noopener'>V4_T06f_cites_china_source_separated_1981_2024.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T06g_lemis_amphibians_unit_separated.csv' target='_blank' rel='noopener'>V4_T06g_lemis_amphibians_unit_separated.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T07b_crossborder_case_level_quantiles.csv' target='_blank' rel='noopener'>V4_T07b_crossborder_case_level_quantiles.csv</a></li><li><a href='https://raw.githubusercontent.com/dingchenchen6/cn-wihd-portal/main/data/V4_T07c_crossborder_dual_solver_check.csv' target='_blank' rel='noopener'>V4_T07c_crossborder_dual_solver_check.csv</a></li></ul>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <strong>CN-WIHD v4.0</strong> &middot; Maintained by Chenchen Ding (<a href="https://dingchenchen6.github.io/chenchen-ding/" target="_blank" rel="noopener" style="color:var(--steel)">Academic Homepage</a>) &middot; Standard national cartography follows GS(2024)0650 (Albers equal-area projection).
+    <strong>CN-WIHD v4.1</strong> &middot; Maintained by Chenchen Ding (<a href="https://dingchenchen6.github.io/chenchen-ding/" target="_blank" rel="noopener" style="color:var(--steel)">Academic Homepage</a>) &middot; Standard national cartography uses GS(2024)0650 (Albers equal-area projection).
   </div>
 </footer>
 
@@ -288,8 +343,31 @@
 </div>
 
 <script>
+  const BLIND95 = [{"cls": "Amphibia", "ord": "Anura", "fam": "Dicroglossidae", "sp": "Quasipaa jiulongensis", "iucn": "VU", "rng": 39307, "mass": 104.0, "views": 4.3}, {"cls": "Amphibia", "ord": "Anura", "fam": "Dicroglossidae", "sp": "Quasipaa shini", "iucn": "EN", "rng": 145082, "mass": 130.0, "views": 5.43}, {"cls": "Amphibia", "ord": "Anura", "fam": "Megophryidae", "sp": "Megophrys glandulosa", "iucn": "LC", "rng": 81360, "mass": 71.0, "views": 3.52}, {"cls": "Amphibia", "ord": "Anura", "fam": "Megophryidae", "sp": "Megophrys spinata", "iucn": "LC", "rng": 202009, "mass": 10.2, "views": 4.59}, {"cls": "Amphibia", "ord": "Anura", "fam": "Ranidae", "sp": "Odorrana grahami", "iucn": "VU", "rng": 344421, "mass": 31.0, "views": 4.98}, {"cls": "Amphibia", "ord": "Anura", "fam": "Ranidae", "sp": "Pelophylax tenggerensis", "iucn": "EN", "rng": 452, "mass": 46.5, "views": 4.44}, {"cls": "Amphibia", "ord": "Anura", "fam": "Ranidae", "sp": "Rana dybowskii", "iucn": "NT", "rng": 1566649, "mass": 15.0, "views": 0.0}, {"cls": "Amphibia", "ord": "Anura", "fam": "Ranidae", "sp": "Rana hanluica", "iucn": "LC", "rng": 338, "mass": 16.8, "views": 4.01}, {"cls": "Amphibia", "ord": "Anura", "fam": "Ranidae", "sp": "Rana omeimontis", "iucn": "LC", "rng": 445385, "mass": 11.7, "views": 3.52}, {"cls": "Aves", "ord": "Anseriformes", "fam": "Anatidae", "sp": "Anas poecilorhyncha", "iucn": "LC", "rng": 11456049, "mass": 1000.0, "views": 18.2}, {"cls": "Aves", "ord": "Pelecaniformes", "fam": "Ardeidae", "sp": "Ixobrychus cinnamomeus", "iucn": "LC", "rng": 9363602, "mass": 126.5, "views": 7.97}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Cisticolidae", "sp": "Prinia crinigera", "iucn": "LC", "rng": 2704624, "mass": 13.7, "views": 5.34}, {"cls": "Aves", "ord": "Cuculiformes", "fam": "Cuculidae", "sp": "Cacomantis sonneratii", "iucn": "LC", "rng": 5661351, "mass": 37.0, "views": 16.71}, {"cls": "Aves", "ord": "Cuculiformes", "fam": "Cuculidae", "sp": "Chrysococcyx maculatus", "iucn": "LC", "rng": 3547225, "mass": 27.4, "views": 15.67}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Emberizidae", "sp": "Emberiza cia", "iucn": "LC", "rng": 4219778, "mass": 25.0, "views": 6.94}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Emberizidae", "sp": "Emberiza leucocephalos", "iucn": "LC", "rng": 8049267, "mass": 28.5, "views": 17.75}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Emberizidae", "sp": "Emberiza pallasi", "iucn": "LC", "rng": 9596274, "mass": 14.0, "views": 23.54}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Emberizidae", "sp": "Emberiza rutila", "iucn": "LC", "rng": 3097599, "mass": 17.5, "views": 29.24}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Emberizidae", "sp": "Emberiza tristrami", "iucn": "LC", "rng": 940739, "mass": 18.0, "views": 27.1}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Fringillidae", "sp": "Chloris ambigua", "iucn": "LC", "rng": 1245689, "mass": 17.3, "views": 10.67}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Fringillidae", "sp": "Leucosticte arctoa", "iucn": "LC", "rng": 3920125, "mass": 30.7, "views": 10.05}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Fringillidae", "sp": "Procarduelis nipalensis", "iucn": "LC", "rng": 1492886, "mass": 22.1, "views": 9.21}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Fringillidae", "sp": "Pyrrhula erythrocephala", "iucn": "LC", "rng": 235194, "mass": 22.3, "views": 6.4}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Laniidae", "sp": "Lanius tigrinus", "iucn": "LC", "rng": 2866009, "mass": 30.1, "views": 29.0}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Motacillidae", "sp": "Anthus roseatus", "iucn": "LC", "rng": 3789543, "mass": 20.6, "views": 10.94}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Motacillidae", "sp": "Anthus rufulus", "iucn": "LC", "rng": 8232277, "mass": 20.4, "views": 10.9}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Motacillidae", "sp": "Anthus sylvanus", "iucn": "LC", "rng": 845305, "mass": 31.0, "views": 16.47}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Muscicapidae", "sp": "Cyornis banyumas", "iucn": "CR", "rng": 1766103, "mass": 14.5, "views": 4.38}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Muscicapidae", "sp": "Enicurus leschenaulti", "iucn": "LC", "rng": 6059229, "mass": 55.0, "views": 8.56}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Muscicapidae", "sp": "Enicurus maculatus", "iucn": "LC", "rng": 1952899, "mass": 40.4, "views": 11.18}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Muscicapidae", "sp": "Ficedula superciliaris", "iucn": "LC", "rng": 1086169, "mass": 8.0, "views": 12.97}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Muscicapidae", "sp": "Niltava sundara", "iucn": "LC", "rng": 2499836, "mass": 21.1, "views": 25.51}, {"cls": "Aves", "ord": "PASSERIFORMES", "fam": "NR", "sp": "Calcarius lapponicus", "iucn": "LC", "rng": 1157653, "mass": 27.8, "views": 28.07}, {"cls": "Aves", "ord": "CUCULIFORMES", "fam": "NR", "sp": "Cuculus varius", "iucn": "LC", "rng": 10271, "mass": 103.0, "views": 7.27}, {"cls": "Aves", "ord": "CHARADRIIFORMES", "fam": "NR", "sp": "Gallinago megala", "iucn": "LC", "rng": 4225, "mass": 121.0, "views": 18.77}, {"cls": "Aves", "ord": "NR", "fam": "NR", "sp": "Psittiparus gularis", "iucn": "NR", "rng": 1675000, "mass": null, "views": 11.33}, {"cls": "Aves", "ord": "PASSERIFORMES", "fam": "NR", "sp": "Saxicola torquatus", "iucn": "NE", "rng": 3860765, "mass": 14.1, "views": 17.29}, {"cls": "Aves", "ord": "NR", "fam": "NR", "sp": "Sinosuthora alphonsiana", "iucn": "NR", "rng": 235000, "mass": null, "views": 5.52}, {"cls": "Aves", "ord": "PASSERIFORMES", "fam": "NR", "sp": "Turdus naumanni", "iucn": "LC", "rng": 800367, "mass": 73.2, "views": 15.97}, {"cls": "Aves", "ord": "PASSERIFORMES", "fam": "NR", "sp": "Zoothera monticola", "iucn": "LC", "rng": 88, "mass": 126.0, "views": 4.37}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Paridae", "sp": "Periparus rubidiventris", "iucn": "LC", "rng": 1019219, "mass": 11.8, "views": 20.09}, {"cls": "Aves", "ord": "Galliformes", "fam": "Phasianidae", "sp": "Bambusicola fytchii", "iucn": "LC", "rng": 643555, "mass": 313.6, "views": 24.78}, {"cls": "Aves", "ord": "Galliformes", "fam": "Phasianidae", "sp": "Perdix dauurica", "iucn": "LC", "rng": 8475569, "mass": 263.4, "views": 22.91}, {"cls": "Aves", "ord": "Piciformes", "fam": "Picidae", "sp": "Picoides canicapillus", "iucn": "LC", "rng": 5197084, "mass": 25.8, "views": -1}, {"cls": "Aves", "ord": "Piciformes", "fam": "Picidae", "sp": "Picoides kizuki", "iucn": "LC", "rng": 1307862, "mass": 19.2, "views": -1}, {"cls": "Aves", "ord": "Piciformes", "fam": "Picidae", "sp": "Picus canus", "iucn": "LC", "rng": 19067160, "mass": 137.0, "views": -1}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Prunellidae", "sp": "Prunella montanella", "iucn": "LC", "rng": 2542645, "mass": 17.0, "views": 13.94}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Pycnonotidae", "sp": "Alophoixus pallidus", "iucn": "LC", "rng": 1799764, "mass": 46.0, "views": 10.33}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Pycnonotidae", "sp": "Brachypodius atriceps", "iucn": "LC", "rng": 3175529, "mass": 25.5, "views": 25.87}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Pycnonotidae", "sp": "Hemixos castanonotus", "iucn": "LC", "rng": 980099, "mass": 35.3, "views": 23.59}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Pycnonotidae", "sp": "Ixos mcclellandii", "iucn": "LC", "rng": 3564852, "mass": 32.5, "views": 5.28}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Pycnonotidae", "sp": "Spizixos canifrons", "iucn": "LC", "rng": 840596, "mass": 44.0, "views": 16.0}, {"cls": "Aves", "ord": "Gruiformes", "fam": "Rallidae", "sp": "Lewinia striata", "iucn": "LC", "rng": 7080012, "mass": 116.0, "views": 12.14}, {"cls": "Aves", "ord": "Gruiformes", "fam": "Rallidae", "sp": "Zapornia akool", "iucn": "LC", "rng": 3422198, "mass": 131.4, "views": 23.29}, {"cls": "Aves", "ord": "Piciformes", "fam": "Ramphastidae", "sp": "Psilopogon franklinii", "iucn": "LC", "rng": 1209630, "mass": 63.5, "views": 18.12}, {"cls": "Aves", "ord": "Charadriiformes", "fam": "Scolopacidae", "sp": "Gallinago stenura", "iucn": "LC", "rng": 6757682, "mass": 113.0, "views": 15.55}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Acrocephalus bistrigiceps", "iucn": "LC", "rng": 3182375, "mass": 8.7, "views": 28.73}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Acrocephalus stentoreus", "iucn": "LC", "rng": 8951368, "mass": 24.2, "views": 10.51}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Acrocephalus tangorum", "iucn": "VU", "rng": 491186, "mass": 8.0, "views": 7.33}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Arundinax aedon", "iucn": "LC", "rng": 6919700, "mass": 22.4, "views": 8.41}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Helopsaltes certhiola", "iucn": "LC", "rng": 12444397, "mass": 14.4, "views": 23.37}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Horornis acanthizoides", "iucn": "LC", "rng": 1552640, "mass": 5.3, "views": 19.36}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Locustella lanceolata", "iucn": "LC", "rng": 9574468, "mass": 10.6, "views": 19.68}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Locustella luteoventris", "iucn": "LC", "rng": 1733140, "mass": 13.2, "views": 9.28}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Megalurus palustris", "iucn": "LC", "rng": 1972934, "mass": 44.1, "views": 8.59}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Phylloscopus armandii", "iucn": "LC", "rng": 2684602, "mass": 9.4, "views": 12.66}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Phylloscopus coronatus", "iucn": "LC", "rng": 2031007, "mass": 10.1, "views": 20.83}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Phylloscopus griseolus", "iucn": "LC", "rng": 2459401, "mass": 7.6, "views": 10.38}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Phylloscopus schwarzi", "iucn": "LC", "rng": 2914580, "mass": 11.4, "views": 12.23}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Sylviidae", "sp": "Phylloscopus trochiloides", "iucn": "LC", "rng": 8714129, "mass": 8.1, "views": 23.61}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Erythrogenys gravivox", "iucn": "LC", "rng": 1965466, "mass": 58.1, "views": 11.89}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Erythrogenys hypoleucos", "iucn": "LC", "rng": 830956, "mass": 75.6, "views": 9.22}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Fulvetta vinipectus", "iucn": "LC", "rng": 507501, "mass": 11.9, "views": 12.95}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Garrulax caerulatus", "iucn": "LC", "rng": 299892, "mass": 85.7, "views": 7.35}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Garrulax cineraceus", "iucn": "LC", "rng": 1653710, "mass": 49.0, "views": -1}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Garrulax davidi", "iucn": "LC", "rng": 1137902, "mass": 56.2, "views": 14.36}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Garrulax lanceolatus", "iucn": "LC", "rng": 1346980, "mass": 80.5, "views": -1}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Heterophasia desgodinsi", "iucn": "LC", "rng": 707550, "mass": 31.0, "views": 5.46}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Schoeniparus rufogularis", "iucn": "LC", "rng": 618754, "mass": 13.6, "views": 7.32}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Yuhina castaniceps", "iucn": "LC", "rng": 320103, "mass": 11.8, "views": 17.99}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Timaliidae", "sp": "Yuhina diademata", "iucn": "LC", "rng": 1445883, "mass": 22.0, "views": 10.85}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Turdidae", "sp": "Geokichla sibirica", "iucn": "LC", "rng": 7490124, "mass": 75.5, "views": 24.5}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Turdidae", "sp": "Turdus dissimilis", "iucn": "LC", "rng": 754010, "mass": 75.0, "views": 19.4}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Turdidae", "sp": "Turdus rubrocanus", "iucn": "LC", "rng": 1863360, "mass": 92.2, "views": 14.77}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Turdidae", "sp": "Turdus ruficollis", "iucn": "LC", "rng": 2253445, "mass": 80.5, "views": 29.25}, {"cls": "Aves", "ord": "Passeriformes", "fam": "Turdidae", "sp": "Zoothera dixoni", "iucn": "LC", "rng": 992447, "mass": 90.0, "views": 8.51}, {"cls": "Mammalia", "ord": "Eulipotyphla", "fam": "Erinaceidae", "sp": "Erinaceus amurensis", "iucn": "LC", "rng": 4253035, "mass": 1400.0, "views": 0.0}, {"cls": "Mammalia", "ord": "Carnivora", "fam": "Herpestidae", "sp": "Urva auropunctata", "iucn": "LC", "rng": 6061269, "mass": 1800.0, "views": -1}, {"cls": "Mammalia", "ord": "Rodentia", "fam": "Muridae", "sp": "Leopoldamys edwardsi", "iucn": "LC", "rng": 2061767, "mass": 480.0, "views": 9.97}, {"cls": "Mammalia", "ord": "Rodentia", "fam": "Sciuridae", "sp": "Dremomys rufigenis", "iucn": "LC", "rng": 1707028, "mass": 335.0, "views": 12.78}, {"cls": "Mammalia", "ord": "Rodentia", "fam": "Sciuridae", "sp": "Hylopetes phayrei", "iucn": "LC", "rng": 1105711, "mass": 227.0, "views": 7.21}, {"cls": "Mammalia", "ord": "Rodentia", "fam": "Sciuridae", "sp": "Petaurista philippensis", "iucn": "LC", "rng": 3398822, "mass": 1676.0, "views": 13.4}, {"cls": "Mammalia", "ord": "Eulipotyphla", "fam": "Soricidae", "sp": "Crocidura sibirica", "iucn": "LC", "rng": 6049046, "mass": 73.0, "views": 4.16}, {"cls": "Reptilia", "ord": "Squamata", "fam": "Colubridae", "sp": "Ptyas major", "iucn": "LC", "rng": 2389651, "mass": 186.2, "views": -1}, {"cls": "Reptilia", "ord": "Squamata", "fam": "Sphaerodactylidae", "sp": "Teratoscincus przewalskii", "iucn": "LC", "rng": 1318054, "mass": 22.0, "views": 10.25}];
+  let curCls = 'ALL';
+
+  function setClassFilter(cls, btn) {
+    curCls = cls;
+    document.querySelectorAll('#blind95 .filter-bar .btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderBlindTable();
+  }
+
+  function renderBlindTable() {
+    const q = (document.getElementById('spSearch').value || '').trim().toLowerCase();
+    const rows = BLIND95.filter(r => (curCls === 'ALL' || r.cls === curCls) &&
+      (!q || r.sp.toLowerCase().includes(q) || r.fam.toLowerCase().includes(q) || r.ord.toLowerCase().includes(q)));
+    document.getElementById('spCount').textContent = 'Showing ' + rows.length + ' of 95 species';
+    document.getElementById('blindBody').innerHTML = rows.map(r =>
+      '<tr><td>' + r.cls + '</td><td>' + r.ord + '</td><td>' + r.fam + '</td><td><em>' + r.sp + '</em></td><td>' +
+      r.iucn + '</td><td>' + (r.rng !== null ? r.rng.toLocaleString() : '-') + '</td><td>' +
+      (r.mass !== null ? r.mass.toLocaleString() : '-') + '</td><td>' +
+      (r.views < 0 ? 'No unique page' : r.views.toFixed(2)) + '</td></tr>'
+    ).join('');
+  }
+
   function filterFigs(grp, btn) {
-    document.querySelectorAll('.filter-bar .btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('#figures .filter-bar .btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     document.querySelectorAll('.fig-card').forEach(c => {
       c.style.display = (grp === 'all' || c.dataset.group === grp) ? 'flex' : 'none';
@@ -302,6 +380,7 @@
   }
   function closeLightbox() { document.getElementById('lb').classList.remove('open'); }
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+  renderBlindTable();
 </script>
 </body>
 </html>
