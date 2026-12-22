@@ -1,4 +1,4 @@
-# CN-WIHD v5.2: Scale, Spatiotemporal Dynamics and Impacts of China's Wildlife Exploitation for Precision Conservation
+# CN-WIHD v6.0: Scale, Spatiotemporal Dynamics and Impacts of China's Wildlife Exploitation for Precision Conservation
 
 Open data, reproducible verification code and interactive portal for the *Nature Sustainability* manuscript **"Scale, spatiotemporal dynamics and impacts of China's wildlife exploitation for precision conservation"** by Chenchen Ding (Peking University / IIASA).
 
@@ -13,7 +13,7 @@ Live portal: https://dingchenchen6.github.io/cn-wihd-portal/
 
 ## Repository Contents
 
-- `docs/index.html` & `docs/assets/`: Interactive portal and 9 publication figures (4 v5.2 Main Figures + 5 Extended Data Figures).
+- `docs/index.html` & `docs/assets/`: Interactive portal and 9 publication figures (6 v6.0 Main Figures + 3 Extended Data Figures).
 - `data/`: 49 aggregated, anonymized FAIR CSV tables (`V50_T01..T07`, `V45_T01..T04`, `V42_T01..T07`, `V4_T01..T07` and spatial summaries). Raw point coordinates and personal identifiers are excluded.
 - `code/reproduce_key_metrics.R`: Independent verification script reproducing headline metrics directly from `data/`.
 
