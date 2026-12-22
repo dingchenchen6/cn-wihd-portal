@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# Verification script for headline CN-WIHD v5.1 statistics from public data/.
+# Verification script for headline CN-WIHD v5.2 statistics from public data/.
 
 data_dir <- file.path("data")
 stopifnot(dir.exists(data_dir))
@@ -42,4 +42,4 @@ cat(sprintf("Precision zoning (31 prov): Z1+Z2 (n=%d) = %.1f%% located smuggling
             nrow(z12), 100 * sum(z12$cb_value_m_rmb) / sum(v50_t04$cb_value_m_rmb),
             nrow(z3), 100 * sum(z3$indi_all) / sum(v50_t04$indi_all)))
 
-cat("CN-WIHD v5.1 verification completed successfully.\n")
+cat("CN-WIHD v5.2 verification completed successfully.\n")
