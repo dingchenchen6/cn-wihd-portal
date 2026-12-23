@@ -1,0 +1,10 @@
+"model","term","n_rows","n_sp","n_sites","beta","se","lo_95","hi_95","p","pdHess"
+"Stratified_Threatened_37spp","foot",922,37,151,-0.7173,0.2494,-1.2061,-0.2285,0.004024,TRUE
+"Stratified_Threatened_37spp","judicial_hunted_slope",922,37,151,0.0347,0.3337,-0.6193,0.6887,0.9172,TRUE
+"Stratified_NonThreatened_16spp","foot",1069,16,158,0.1275,0.1108,-0.0897,0.3448,0.2499,TRUE
+"Joint_AllYears_53spp","foot",1991,53,158,-0.1232,0.2118,-0.5383,0.292,0.5608,TRUE
+"Joint_AllYears_53spp","foot:thr_strict",1991,53,158,-0.7021,0.2904,-1.2713,-0.133,0.01561,TRUE
+"Joint_AllYears_53spp","foot_threatened_total",1991,37,158,-0.8253,0.2501,-1.3155,-0.3351,0.0009673,TRUE
+"Joint_2014_2019_Window","foot",1025,44,80,-0.0976,0.2537,-0.5947,0.3996,0.7005,TRUE
+"Joint_2014_2019_Window","foot:thr_strict",1025,44,80,-0.4576,0.3261,-1.0967,0.1815,0.1605,TRUE
+"Joint_2014_2019_Window","foot_threatened_total",1025,29,80,-0.5552,0.2857,-1.1152,0.0048,0.05201,TRUE
