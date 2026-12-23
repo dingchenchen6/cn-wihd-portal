@@ -1,0 +1,8 @@
+spec,class,n,narrow_20k_pct,iucn51_thr_coded_use0_n,use_slope,se,lo_95,hi_95,p
+SingleClass_Mammalia,Mammalia,456,5.9,14,0.635,0.095,0.448,0.822,7.98e-11
+SingleClass_Reptilia,Reptilia,212,22.2,7,0.248,0.128,-0.003,0.499,0.0544
+SingleClass_Aves,Aves,1132,7.7,18,-0.043,0.028,-0.099,0.012,0.122
+SingleClass_Amphibia,Amphibia,252,42.9,27,-0.075,0.123,-0.316,0.166,0.544
+Amphibia_linear_no_endemic,Amphibia,252,42.9,27,-0.05,0.123,-0.292,0.192,0.685
+Amphibia_wide_ge20k_km2,Amphibia,144,0,10,0.067,0.122,-0.173,0.306,0.587
+Amphibia_narrow_lt20k_km2,Amphibia,108,100,17,-0.296,0.252,-0.79,0.197,0.242

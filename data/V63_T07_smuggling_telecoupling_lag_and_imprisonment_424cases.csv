@@ -1,0 +1,9 @@
+metric,n_cases,stat_primary,share_or_secondary
+Total valued cases (all),424,2.678,100
+Foreign / non-CN-terrestrial only,322,2.4,89.6
+Involving >=1 CN native terrestrial sp,102,0.278,10.4
+Adjudicated 2018-2020 (cleaned judgment year),213,1.962,73.2
+Committed 2018-2020 (Year_Crime),142,0.562,21
+Adjudication lag: all valued (median / mean yr),422,1,1.41
+Adjudication lag: mega >=10M (median / mean yr),37,2,3.3
+Mega-case imprisonment: median mo / >=10yr share %,36,102,44.4

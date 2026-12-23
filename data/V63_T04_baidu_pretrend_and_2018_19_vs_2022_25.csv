@@ -1,0 +1,21 @@
+keyword_en,category,p2011_13,p2014_17,p2018_19,p2020_21,p2022_25,pre_slope_yr,pre_p,chg_post20_vs_pre11_19_pct,chg_22_25_vs_18_19_pct
+Bamboo rat,Species_Mammalia,1566.8,3129.3,3848.6,1854.4,1102.9,0.133,6.1e-23,-51.1,-71.3
+Mist net (bird trap),Emerging_Pet_Gear,257.6,294.6,272.9,159.4,118.1,0.016,0.00671,-52.5,-56.7
+Hwamei (Garrulax canorus),Species_Aves,1396.5,2382.3,3596.1,1963.3,1594.1,0.135,1.78e-33,-26.1,-55.7
+Pangolin scales,Illegal_Consumption,235.4,329.2,552.9,369.2,280.1,0.1,1.77e-12,-10.9,-49.3
+Red-billed leiothrix,Species_Aves,138,509.6,409.5,240.1,213.4,0.196,1.3e-21,-38.8,-47.9
+Slingshot,Coded_or_Substitute,1728.6,2974,1415.5,929.2,764,-0.003,0.847,-63,-46
+Ivory,Illegal_Consumption,879.6,1353.8,1043.6,827.9,595.1,0.041,0.000408,-40.3,-43
+Tiger bone,Illegal_Consumption,298,528.2,593.4,555.1,419.2,0.11,6.33e-32,-0.3,-29.4
+Shark fin,Illegal_Consumption,1385.7,1641.2,1304.6,1265.8,978.8,0.009,0.231,-27.5,-25
+Game meat (yewei),Illegal_Consumption,252.2,310.5,247,652.4,187.9,0.012,0.0888,23.8,-23.9
+Rhino horn,Illegal_Consumption,625.3,1168.4,920,945.3,812.5,0.071,3.51e-11,-8.1,-11.7
+Bear bile,Illegal_Consumption,598.7,554.5,811.2,856.4,741.1,0.068,7.26e-08,24.5,-8.6
+Reptile pets,Emerging_Pet_Gear,131.8,179,194.7,208.3,211.2,0.068,6.69e-26,26.1,8.5
+Biodiversity,Policy_Law,367.6,417.7,549.2,901.2,645.6,0.057,2.23e-07,69.9,17.6
+Newts/salamanders,Species_Amphibia,987.3,1785.9,1391.2,1655.7,1778.2,0.077,8.99e-10,21.3,27.8
+National Park,Policy_Law,174,254.3,320.7,424.5,433.5,0.1,1.07e-45,77.7,35.2
+Geckos,Coded_or_Substitute,412.4,601.3,902.2,1209.2,1224,0.123,1.26e-26,101.4,35.7
+Corn snake,Coded_or_Substitute,380.7,814.8,600.9,868.9,894.3,0.096,1.13e-10,42.3,48.8
+Wildlife Protection Law,Policy_Law,248.4,274.4,308.9,619.8,468.9,0.045,3.95e-06,89.9,51.8
+Thermal imager,Coded_or_Substitute,194.9,212,187.5,195.3,378.1,0.009,0.195,57.9,101.7

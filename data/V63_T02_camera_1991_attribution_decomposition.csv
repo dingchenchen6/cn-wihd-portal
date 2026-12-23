@@ -1,0 +1,12 @@
+model,term,n_rows,n_sp,n_sites,beta,se,lo_95,hi_95,p,pdHess
+Joint_53spp_foot_x_thr,foot,1991,53,158,-0.1232,0.2118,-0.5383,0.292,0.5608,TRUE
+Joint_53spp_foot_x_thr,foot:thr_strict,1991,53,158,-0.7021,0.2904,-1.2713,-0.133,0.01561,TRUE
+Joint_53spp_foot_x_thr_plus_mass,foot,1991,53,158,-0.164,0.2025,-0.5609,0.2329,0.418,TRUE
+Joint_53spp_foot_x_thr_plus_mass,foot:thr_strict,1991,53,158,-0.5799,0.2867,-1.1418,-0.0179,0.04312,TRUE
+Joint_53spp_foot_x_thr_plus_mass,foot:log_mkg,1991,53,158,-0.2929,0.1386,-0.5646,-0.0212,0.03461,TRUE
+Joint_53spp_foot_x_hunted,foot,1991,53,158,-1.4735,0.5979,-2.6454,-0.3016,0.01373,TRUE
+Joint_53spp_foot_x_hunted,h:foot,1991,53,158,1.1122,0.6002,-0.0643,2.2887,0.06389,TRUE
+Thr37_individuals_density_check,x_ind,922,37,151,-0.6659,0.5482,-1.7404,0.4086,0.2245,TRUE
+Thr37_individuals_density_check,foot,922,37,151,-0.7389,0.2512,-1.2313,-0.2466,0.003266,TRUE
+Thr37_carnivore_vs_noncarnivore,foot,922,37,151,-0.5838,0.4153,-1.3979,0.2302,0.1598,TRUE
+Thr37_carnivore_vs_noncarnivore,foot:is_carn,922,37,151,-0.5068,0.617,-1.7162,0.7027,0.4115,TRUE
