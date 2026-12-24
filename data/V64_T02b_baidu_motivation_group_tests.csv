@@ -1,0 +1,14 @@
+test_type,comparison,n,stat_primary,stat_secondary,p_raw,p_holm
+Group_Summary,1_Statutory_2020_21_Targets,16,-36.2,IQR -48.2 to -16.4% (15/16 declining),,
+Group_Summary,2_Legacy_TCM_and_Status_Luxury,12,-27.2,IQR -38.7 to -10.5% (11/12 declining),,
+Group_Summary,3_Exotic_Pets_and_Optics,11,0.1,IQR -15.9 to 31.8% (5/11 declining),,
+Group_Summary,4_Legal_Food_Benchmarks,5,-19,IQR -24.4 to -16.6% (5/5 declining),,
+Group_Summary,5_Policy_and_Flagship_Awareness,15,-2.1,IQR -14.7 to 10.5% (9/15 declining),,
+Kruskal_Wallis,All_5_groups_59valid_kw,59,19.08,df=4,0.000758,
+Kruskal_Wallis,Three_use_gear_groups_39kw,39,11.87,df=2,0.00264,
+Kruskal_Wallis,Three_use_gear_excl_drone_38kw,38,10.67,df=2,0.00482,
+Pairwise_Wilcoxon,G1_Statutory_vs_G3_ExoticOptics,27,25,Medians_-36.2_vs_+0.1,0.00204,0.00612
+Pairwise_Wilcoxon,G1_Statutory_vs_G2_LegacyTCM,28,72.5,Medians_-36.2_vs_-27.2,0.286,0.286
+Pairwise_Wilcoxon,G2_LegacyTCM_vs_G3_ExoticOptics,23,22,Medians_-27.2_vs_+0.1,0.00742,0.0148
+Benchmark_Wilcoxon,G1_Statutory_vs_G4_LegalFood,21,25,Medians_-36.2_vs_-19.0,0.231,
+Benchmark_Wilcoxon,G3_ExoticOptics_vs_G4_LegalFood,16,43,Medians_+0.1_vs_-19.0,0.0893,

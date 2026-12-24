@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# Verification script for headline CN-WIHD v6.3 statistics from public data/.
+# Verification script for headline CN-WIHD v6.4 statistics from public data/.
 
 data_dir <- file.path("data")
 stopifnot(dir.exists(data_dir))
@@ -86,4 +86,21 @@ cat(sprintf("Precision zoning (31 prov): Z1+Z2 (n=%d) = %.1f%% located smuggling
             nrow(z12), 100 * sum(z12$cb_value_m_rmb) / sum(v50_t04$cb_value_m_rmb),
             nrow(z3), 100 * sum(z3$indi_all) / sum(v50_t04$indi_all)))
 
-cat("CN-WIHD v6.3 verification completed successfully.\n")
+v64_t01a <- read.csv(file.path(data_dir, "V64_T01a_multisource_overlap_and_taxonomic_bias_3012spp.csv"))
+v64_t01b <- read.csv(file.path(data_dir, "V64_T01b_multisource_trait_filter_logistic_3012spp.csv"))
+v64_t02b <- read.csv(file.path(data_dir, "V64_T02b_baidu_motivation_group_tests.csv"))
+
+vd_ov <- subset(v64_t01a, stream == "Domestic hunting verdicts")
+vd_ar <- subset(v64_t01b, spec == "Full_6pred_with_habitats" & stream == "Domestic hunting verdicts" & predictor == "Artificial/anthropogenic habitat")
+ci_lw <- subset(v64_t01b, spec == "Full_6pred_with_habitats" & stream == "CITES China trade archive" & predictor == "2021 State Key Protected")
+sm_lw <- subset(v64_t01b, spec == "Full_6pred_with_habitats" & stream == "Cross-border smuggling cases" & predictor == "2021 State Key Protected")
+cat(sprintf("Multi-source bias (3,012 spp): Verdicts unique=%.1f%%, Jaccard w/ smuggle=%.3f, anthro OR=%.2f (P=%.4f) | Key-protected OR: CITES=%.2f, Smuggle=%.2f\n",
+            vd_ov$unique_among_4use_pct, vd_ov$jaccard_smuggle, vd_ar$odds_ratio, vd_ar$p, ci_lw$odds_ratio, sm_lw$odds_ratio))
+
+kw5 <- subset(v64_t02b, comparison == "All_5_groups_59valid_kw")
+kw3 <- subset(v64_t02b, comparison == "Three_use_gear_groups_39kw")
+pw13 <- subset(v64_t02b, comparison == "G1_Statutory_vs_G3_ExoticOptics")
+cat(sprintf("Baidu 59-kw motivation groups: 5-group KW H=%.2f (P=%.5f) | 3-use KW H=%.2f (P=%.5f) | G1 vs G3 Holm P=%.4f\n",
+            kw5$stat_primary, kw5$p_raw, kw3$stat_primary, kw3$p_raw, pw13$p_holm))
+
+cat("CN-WIHD v6.4 verification completed successfully.\n")

@@ -1,0 +1,7 @@
+stream,n_species,pct_terrestrial,unique_among_4use_n,unique_among_4use_pct,mammalia_pct,aves_pct,reptilia_pct,amphibia_pct,cn_threatened_pct,law21_key_pct,median_mass_g,median_range_km2,jaccard_verdict,jaccard_smuggle,jaccard_cites,jaccard_iucn51,jaccard_wiki_top
+All native terrestrial vertebrates (baseline),3012,100,,,21.3,43.5,17.3,17.9,22,20.6,41.1,764897,,,,,
+Domestic hunting verdicts,610,20.3,371,60.8,15.9,73.4,3.1,7.5,18.9,33.9,129.1,3611834,1,0.043,0.179,0.18,0.375
+Cross-border smuggling cases,46,1.5,0,0,58.7,8.7,32.6,0,73.2,80.4,8500,4078677,0.043,1,0.193,0.051,0.058
+CITES China trade archive,238,7.9,23,9.7,35.7,49.2,13.9,1.3,60.2,84.9,2100,3291398,0.179,0.193,1,0.22,0.256
+IUCN Threat 5.1 hunting/trapping,670,22.2,396,59.1,27.2,26.6,19.1,27.2,53.1,46.4,250,1043097,0.18,0.051,0.22,1,0.257
+High Chinese Wikipedia visibility (top 25%),753,25,219,29.1,21,58.8,14.5,5.7,28.9,39.6,266.5,3695792,0.375,0.058,0.256,0.257,1

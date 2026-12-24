@@ -1,0 +1,51 @@
+spec,stream,n_total,n_detected,mcfadden_r2,predictor,log_odds,se,odds_ratio,or_lo95,or_hi95,p
+Full_6pred_with_habitats,Domestic hunting verdicts,1894,519,0.253,"Body mass (log10, SD)",1.071,0.089,2.919,2.451,3.478,3.47e-33
+Full_6pred_with_habitats,Domestic hunting verdicts,1894,519,0.253,"Range area (log10, SD)",1.023,0.1,2.782,2.289,3.382,9.45e-25
+Full_6pred_with_habitats,Domestic hunting verdicts,1894,519,0.253,Artificial/anthropogenic habitat,0.401,0.132,1.494,1.154,1.935,0.00233
+Full_6pred_with_habitats,Domestic hunting verdicts,1894,519,0.253,Forest habitat,0.368,0.142,1.445,1.094,1.908,0.00947
+Full_6pred_with_habitats,Domestic hunting verdicts,1894,519,0.253,China Red List threatened (VU/EN/CR),-0.334,0.194,0.716,0.49,1.046,0.0843
+Full_6pred_with_habitats,Domestic hunting verdicts,1894,519,0.253,2021 State Key Protected,-0.302,0.18,0.739,0.52,1.052,0.0929
+MaxCoverage_4pred_no_habitats,Domestic hunting verdicts,2302,587,0.255,"Body mass (log10, SD)",0.96,0.079,2.611,2.234,3.051,1.35e-33
+MaxCoverage_4pred_no_habitats,Domestic hunting verdicts,2302,587,0.255,"Range area (log10, SD)",1.136,0.093,3.114,2.594,3.739,4.13e-34
+MaxCoverage_4pred_no_habitats,Domestic hunting verdicts,2302,587,0.255,China Red List threatened (VU/EN/CR),-0.475,0.185,0.622,0.433,0.893,0.0102
+MaxCoverage_4pred_no_habitats,Domestic hunting verdicts,2302,587,0.255,2021 State Key Protected,-0.151,0.165,0.86,0.621,1.189,0.36
+Full_6pred_with_habitats,Cross-border smuggling cases,1894,33,0.514,"Body mass (log10, SD)",1.006,0.25,2.734,1.675,4.461,5.71e-05
+Full_6pred_with_habitats,Cross-border smuggling cases,1894,33,0.514,"Range area (log10, SD)",0.833,0.376,2.3,1.101,4.805,0.0266
+Full_6pred_with_habitats,Cross-border smuggling cases,1894,33,0.514,Artificial/anthropogenic habitat,1.763,0.523,5.831,2.09,16.264,0.000755
+Full_6pred_with_habitats,Cross-border smuggling cases,1894,33,0.514,Forest habitat,0.754,0.601,2.125,0.654,6.903,0.21
+Full_6pred_with_habitats,Cross-border smuggling cases,1894,33,0.514,China Red List threatened (VU/EN/CR),0.114,0.545,1.121,0.385,3.263,0.834
+Full_6pred_with_habitats,Cross-border smuggling cases,1894,33,0.514,2021 State Key Protected,2.15,0.713,8.589,2.122,34.764,0.00257
+MaxCoverage_4pred_no_habitats,Cross-border smuggling cases,2302,41,0.482,"Body mass (log10, SD)",0.895,0.218,2.448,1.599,3.75,3.84e-05
+MaxCoverage_4pred_no_habitats,Cross-border smuggling cases,2302,41,0.482,"Range area (log10, SD)",1.413,0.364,4.11,2.013,8.392,0.000104
+MaxCoverage_4pred_no_habitats,Cross-border smuggling cases,2302,41,0.482,China Red List threatened (VU/EN/CR),0.105,0.489,1.111,0.426,2.897,0.83
+MaxCoverage_4pred_no_habitats,Cross-border smuggling cases,2302,41,0.482,2021 State Key Protected,2.247,0.629,9.458,2.758,32.432,0.000352
+Full_6pred_with_habitats,CITES China trade archive,1894,193,0.543,"Body mass (log10, SD)",1.337,0.161,3.809,2.778,5.224,1.02e-16
+Full_6pred_with_habitats,CITES China trade archive,1894,193,0.543,"Range area (log10, SD)",0.652,0.15,1.919,1.43,2.575,1.4e-05
+Full_6pred_with_habitats,CITES China trade archive,1894,193,0.543,Artificial/anthropogenic habitat,1.01,0.241,2.746,1.712,4.405,2.78e-05
+Full_6pred_with_habitats,CITES China trade archive,1894,193,0.543,Forest habitat,0.817,0.26,2.265,1.36,3.772,0.00169
+Full_6pred_with_habitats,CITES China trade archive,1894,193,0.543,China Red List threatened (VU/EN/CR),0.358,0.252,1.431,0.873,2.345,0.155
+Full_6pred_with_habitats,CITES China trade archive,1894,193,0.543,2021 State Key Protected,2.843,0.322,17.16,9.126,32.267,1.11e-18
+MaxCoverage_4pred_no_habitats,CITES China trade archive,2302,220,0.519,"Body mass (log10, SD)",1.256,0.136,3.511,2.687,4.586,3.3e-20
+MaxCoverage_4pred_no_habitats,CITES China trade archive,2302,220,0.519,"Range area (log10, SD)",0.859,0.141,2.36,1.789,3.112,1.18e-09
+MaxCoverage_4pred_no_habitats,CITES China trade archive,2302,220,0.519,China Red List threatened (VU/EN/CR),0.298,0.237,1.348,0.847,2.144,0.208
+MaxCoverage_4pred_no_habitats,CITES China trade archive,2302,220,0.519,2021 State Key Protected,2.68,0.276,14.588,8.494,25.053,2.64e-22
+Full_6pred_with_habitats,IUCN Threat 5.1 hunting/trapping,1894,447,0.355,"Body mass (log10, SD)",0.994,0.094,2.701,2.245,3.249,5.3e-26
+Full_6pred_with_habitats,IUCN Threat 5.1 hunting/trapping,1894,447,0.355,"Range area (log10, SD)",0.841,0.103,2.319,1.895,2.837,2.96e-16
+Full_6pred_with_habitats,IUCN Threat 5.1 hunting/trapping,1894,447,0.355,Artificial/anthropogenic habitat,0.002,0.153,1.002,0.742,1.353,0.991
+Full_6pred_with_habitats,IUCN Threat 5.1 hunting/trapping,1894,447,0.355,Forest habitat,-0.14,0.159,0.869,0.636,1.189,0.38
+Full_6pred_with_habitats,IUCN Threat 5.1 hunting/trapping,1894,447,0.355,China Red List threatened (VU/EN/CR),1.269,0.178,3.557,2.508,5.043,1.07e-12
+Full_6pred_with_habitats,IUCN Threat 5.1 hunting/trapping,1894,447,0.355,2021 State Key Protected,1.248,0.192,3.483,2.391,5.072,7.74e-11
+MaxCoverage_4pred_no_habitats,IUCN Threat 5.1 hunting/trapping,2302,541,0.336,"Body mass (log10, SD)",0.978,0.082,2.659,2.262,3.125,2.06e-32
+MaxCoverage_4pred_no_habitats,IUCN Threat 5.1 hunting/trapping,2302,541,0.336,"Range area (log10, SD)",0.638,0.082,1.892,1.611,2.221,6.67e-15
+MaxCoverage_4pred_no_habitats,IUCN Threat 5.1 hunting/trapping,2302,541,0.336,China Red List threatened (VU/EN/CR),1.015,0.155,2.758,2.034,3.74,6.62e-11
+MaxCoverage_4pred_no_habitats,IUCN Threat 5.1 hunting/trapping,2302,541,0.336,2021 State Key Protected,1.167,0.17,3.211,2.3,4.482,7.08e-12
+Full_6pred_with_habitats,High Chinese Wikipedia visibility (top 25%),1894,594,0.263,"Body mass (log10, SD)",1.219,0.088,3.384,2.85,4.017,4.5e-44
+Full_6pred_with_habitats,High Chinese Wikipedia visibility (top 25%),1894,594,0.263,"Range area (log10, SD)",0.572,0.078,1.772,1.52,2.067,2.89e-13
+Full_6pred_with_habitats,High Chinese Wikipedia visibility (top 25%),1894,594,0.263,Artificial/anthropogenic habitat,0.822,0.13,2.276,1.765,2.935,2.35e-10
+Full_6pred_with_habitats,High Chinese Wikipedia visibility (top 25%),1894,594,0.263,Forest habitat,0.212,0.136,1.237,0.947,1.615,0.119
+Full_6pred_with_habitats,High Chinese Wikipedia visibility (top 25%),1894,594,0.263,China Red List threatened (VU/EN/CR),-0.016,0.186,0.984,0.684,1.417,0.932
+Full_6pred_with_habitats,High Chinese Wikipedia visibility (top 25%),1894,594,0.263,2021 State Key Protected,0.261,0.172,1.298,0.927,1.82,0.129
+MaxCoverage_4pred_no_habitats,High Chinese Wikipedia visibility (top 25%),2302,701,0.234,"Body mass (log10, SD)",1.156,0.076,3.177,2.739,3.685,1.45e-52
+MaxCoverage_4pred_no_habitats,High Chinese Wikipedia visibility (top 25%),2302,701,0.234,"Range area (log10, SD)",0.684,0.072,1.983,1.722,2.283,1.68e-21
+MaxCoverage_4pred_no_habitats,High Chinese Wikipedia visibility (top 25%),2302,701,0.234,China Red List threatened (VU/EN/CR),-0.086,0.164,0.917,0.665,1.265,0.599
+MaxCoverage_4pred_no_habitats,High Chinese Wikipedia visibility (top 25%),2302,701,0.234,2021 State Key Protected,0.281,0.153,1.324,0.981,1.787,0.0662
